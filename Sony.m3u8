@@ -1916,3 +1916,504 @@ http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/133808
 http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/133807
 #EXTINF:-1 tvg-id="" tvg-name="DE: Dazn Bar 2 2K DE" tvg-logo="https://www.lyngsat-logo.com/logo/tv/dd/dazn-de.png" group-title="PREMIUM SPORT CSATORNÁK",DE: Dazn Bar 2 2K DE
 http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/133806
+
+#EXTINF:-1 tvg-id="" tvg-name="DE: Dazn Red Bull TV FHD" tvg-logo="" group-title="PREMIUM SPORT CSATORNÁK",DE: Dazn Red Bull TV FHD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/133805
+#EXTINF:-1 tvg-id="" tvg-name="DE: DAZN 1 FHD" tvg-logo="https://www.lyngsat-logo.com/logo/tv/dd/dazn-de.png" group-title="PREMIUM SPORT CSATORNÁK",DE: DAZN 1 FHD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/133804
+#EXTINF:-1 tvg-id="" tvg-name="DE: DAZN 2 FHD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/DAZN_2.svg/2560px-DAZN_2.svg.png" group-title="PREMIUM SPORT CSATORNÁK",DE: DAZN 2 FHD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/133803
+#EXTINF:-1 tvg-id="" tvg-name="UK: Sky Sports NFL FHD" tvg-logo="https://tvprofil.com/img/kanali-logo/Sky-sports-action-logo.png" group-title="PREMIUM SPORT CSATORNÁK",UK: Sky Sports NFL FHD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/133802
+#EXTINF:-1 tvg-id="" tvg-name="UK: Sky Sports NFL HD" tvg-logo="https://tvprofil.com/img/kanali-logo/Sky-sports-action-logo.png" group-title="PREMIUM SPORT CSATORNÁK",UK: Sky Sports NFL HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/133801
+#EXTINF:-1 tvg-id="" tvg-name="UK: Sky Sports+ FHD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Sky_Sport_Arena_-_Logo_2020.svg/1280px-Sky_Sport_Arena_-_Logo_2020.svg.png" group-title="PREMIUM SPORT CSATORNÁK",UK: Sky Sports+ FHD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/133800
+#EXTINF:-1 tvg-id="" tvg-name="UK: Sky Sports+ HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Sky_Sport_Arena_-_Logo_2020.svg/1280px-Sky_Sport_Arena_-_Logo_2020.svg.png" group-title="PREMIUM SPORT CSATORNÁK",UK: Sky Sports+ HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/133799
+#EXTINF:-1 tvg-id="" tvg-name="UK: Sky Sports Cricket FHD" tvg-logo="https://q7h8x4g8.stackpathcdn.com/wp-content/uploads/2020/09/Sky-Sports-Cricket-2020-logo-250.png" group-title="PREMIUM SPORT CSATORNÁK",UK: Sky Sports Cricket FHD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/133798
+#EXTINF:-1 tvg-id="" tvg-name="UK: Sky Sports Cricket HD" tvg-logo="https://q7h8x4g8.stackpathcdn.com/wp-content/uploads/2020/09/Sky-Sports-Cricket-2020-logo-250.png" group-title="PREMIUM SPORT CSATORNÁK",UK: Sky Sports Cricket HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/133797
+#EXTINF:-1 tvg-id="" tvg-name="UK: Sky Sports F1 FHD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Sky_Sport_F1_-_Logo_2020.svg/2560px-Sky_Sport_F1_-_Logo_2020.svg.png" group-title="PREMIUM SPORT CSATORNÁK",UK: Sky Sports F1 FHD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/133796
+#EXTINF:-1 tvg-id="" tvg-name="UK: Sky Sports F1 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Sky_Sport_F1_-_Logo_2020.svg/2560px-Sky_Sport_F1_-_Logo_2020.svg.png" group-title="PREMIUM SPORT CSATORNÁK",UK: Sky Sports F1 HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/133795
+#EXTINF:-1 tvg-id="" tvg-name="UK: Sky Sports Football FHD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Sky_Sport_Football_-_Logo_2020.svg/2560px-Sky_Sport_Football_-_Logo_2020.svg.png" group-title="PREMIUM SPORT CSATORNÁK",UK: Sky Sports Football FHD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/133794
+#EXTINF:-1 tvg-id="" tvg-name="UK: Sky Sports Football HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Sky_Sport_Football_-_Logo_2020.svg/2560px-Sky_Sport_Football_-_Logo_2020.svg.png" group-title="PREMIUM SPORT CSATORNÁK",UK: Sky Sports Football HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/133793
+#EXTINF:-1 tvg-id="" tvg-name="UK: Sky Sports Golf FHD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Sky_Sport_Golf_-_Logo_2018.svg/1280px-Sky_Sport_Golf_-_Logo_2018.svg.png" group-title="PREMIUM SPORT CSATORNÁK",UK: Sky Sports Golf FHD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/133792
+#EXTINF:-1 tvg-id="" tvg-name="UK: Sky Sports Golf HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Sky_Sport_Golf_-_Logo_2018.svg/1280px-Sky_Sport_Golf_-_Logo_2018.svg.png" group-title="PREMIUM SPORT CSATORNÁK",UK: Sky Sports Golf HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/133791
+#EXTINF:-1 tvg-id="" tvg-name="UK: Sky Sports Main Event FHD" tvg-logo="https://q7h8x4g8.stackpathcdn.com/wp-content/uploads/2020/09/Sky-Sports-ME-2020-logo-250.png" group-title="PREMIUM SPORT CSATORNÁK",UK: Sky Sports Main Event FHD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/133790
+#EXTINF:-1 tvg-id="" tvg-name="UK: Sky Sports Main Event HD" tvg-logo="https://q7h8x4g8.stackpathcdn.com/wp-content/uploads/2020/09/Sky-Sports-ME-2020-logo-250.png" group-title="PREMIUM SPORT CSATORNÁK",UK: Sky Sports Main Event HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/133789
+#EXTINF:-1 tvg-id="" tvg-name="UK: Sky Sports Mix FHD" tvg-logo="https://q7h8x4g8.stackpathcdn.com/wp-content/uploads/2020/09/Sky-Sports-Mix-2020-logo-250.png" group-title="PREMIUM SPORT CSATORNÁK",UK: Sky Sports Mix FHD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/133788
+#EXTINF:-1 tvg-id="" tvg-name="UK: Sky Sports Mix HD" tvg-logo="https://q7h8x4g8.stackpathcdn.com/wp-content/uploads/2020/09/Sky-Sports-Mix-2020-logo-250.png" group-title="PREMIUM SPORT CSATORNÁK",UK: Sky Sports Mix HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/133787
+#EXTINF:-1 tvg-id="" tvg-name="UK: Sky Sports News FHD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f5/Sky_Sports_News_UK_logo_2020.png" group-title="PREMIUM SPORT CSATORNÁK",UK: Sky Sports News FHD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/133786
+#EXTINF:-1 tvg-id="" tvg-name="UK: Sky Sports News HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f5/Sky_Sports_News_UK_logo_2020.png" group-title="PREMIUM SPORT CSATORNÁK",UK: Sky Sports News HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/133785
+#EXTINF:-1 tvg-id="" tvg-name="UK: Sky Sports Premier League FHD" tvg-logo="https://www.nicepng.com/png/detail/213-2133982_sky-sports-logo-png.png" group-title="PREMIUM SPORT CSATORNÁK",UK: Sky Sports Premier League FHD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/133784
+#EXTINF:-1 tvg-id="" tvg-name="UK: Sky Sports Premier League HD" tvg-logo="https://www.nicepng.com/png/detail/213-2133982_sky-sports-logo-png.png" group-title="PREMIUM SPORT CSATORNÁK",UK: Sky Sports Premier League HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/133783
+#EXTINF:-1 tvg-id="" tvg-name="UK: Sky Sports Racing FHD" tvg-logo="https://media.info/i/lf/0/1546303327/1161.png" group-title="PREMIUM SPORT CSATORNÁK",UK: Sky Sports Racing FHD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/133782
+#EXTINF:-1 tvg-id="" tvg-name="UK: Sky Sports Racing HD" tvg-logo="https://media.info/i/lf/0/1546303327/1161.png" group-title="PREMIUM SPORT CSATORNÁK",UK: Sky Sports Racing HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/133781
+#EXTINF:-1 tvg-id="" tvg-name="UK: TNT SPORT 1 FHD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/TNT_Sports_%282023%29.svg/330px-TNT_Sports_%282023%29.svg.png" group-title="PREMIUM SPORT CSATORNÁK",UK: TNT SPORT 1 FHD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/133780
+#EXTINF:-1 tvg-id="" tvg-name="UK: TNT SPORT 1 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/TNT_Sports_%282023%29.svg/330px-TNT_Sports_%282023%29.svg.png" group-title="PREMIUM SPORT CSATORNÁK",UK: TNT SPORT 1 HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/133779
+#EXTINF:-1 tvg-id="" tvg-name="UK: TNT SPORT 2 FHD" tvg-logo="https://s3-eu-west-1.amazonaws.com/static.media.info/l/o/1/1540.1647385004.png" group-title="PREMIUM SPORT CSATORNÁK",UK: TNT SPORT 2 FHD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/133778
+#EXTINF:-1 tvg-id="" tvg-name="UK: TNT SPORT 2 HD" tvg-logo="https://s3-eu-west-1.amazonaws.com/static.media.info/l/o/1/1540.1647385004.png" group-title="PREMIUM SPORT CSATORNÁK",UK: TNT SPORT 2 HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/133777
+#EXTINF:-1 tvg-id="" tvg-name="UK: TNT Sport 3 FHD" tvg-logo="https://s3-eu-west-1.amazonaws.com/static.media.info/l/o/5/5712.1647385037.png" group-title="PREMIUM SPORT CSATORNÁK",UK: TNT Sport 3 FHD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/133776
+#EXTINF:-1 tvg-id="" tvg-name="UK: TNT SPORT 3 HD" tvg-logo="https://s3-eu-west-1.amazonaws.com/static.media.info/l/o/5/5712.1647385037.png" group-title="PREMIUM SPORT CSATORNÁK",UK: TNT SPORT 3 HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/133775
+#EXTINF:-1 tvg-id="" tvg-name="UK: TNT SPORT 4 FHD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/6/6b/TNT_Sports_4_logo.png" group-title="PREMIUM SPORT CSATORNÁK",UK: TNT SPORT 4 FHD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/133774
+#EXTINF:-1 tvg-id="" tvg-name="UK: TNT SPORT 4 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/6/6b/TNT_Sports_4_logo.png" group-title="PREMIUM SPORT CSATORNÁK",UK: TNT SPORT 4 HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/133773
+#EXTINF:-1 tvg-id="" tvg-name="UK: TNT SPORT 5 HD" tvg-logo="https://img01.products.bt.co.uk/content/dam/bt/portal/images/logos/channel-logo/full-logo/2022/BTSPORT_5_2022_WHITE_RGB.png" group-title="PREMIUM SPORT CSATORNÁK",UK: TNT SPORT 5 HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/133772
+#EXTINF:-1 tvg-id="" tvg-name="UK: TNT SPORT 6 HD" tvg-logo="https://img01.products.bt.co.uk/content/dam/bt/portal/images/logos/channel-logo/full-logo/2022/BTSPORT_6_2022_WHITE_RGB.png" group-title="PREMIUM SPORT CSATORNÁK",UK: TNT SPORT 6 HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/133771
+#EXTINF:-1 tvg-id="" tvg-name="UK: TNT SPORT 7 HD" tvg-logo="https://www.thesun.co.uk/wp-content/uploads/2022/02/NINTCHDBPICT000622725680.jpg" group-title="PREMIUM SPORT CSATORNÁK",UK: TNT SPORT 7 HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/133770
+#EXTINF:-1 tvg-id="" tvg-name="UK: TNT SPORT 8 HD" tvg-logo="https://img01.products.bt.co.uk/content/dam/bt/portal/images/logos/channel-logo/full-logo/2022/BTSPORT_8_2022_WHITE_RGB.png" group-title="PREMIUM SPORT CSATORNÁK",UK: TNT SPORT 8 HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/133769
+#EXTINF:-1 tvg-id="" tvg-name="UK: TNT SPORT 9 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/BT_Sport_logo_2019.svg/800px-BT_Sport_logo_2019.svg.png" group-title="PREMIUM SPORT CSATORNÁK",UK: TNT SPORT 9 HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/133768
+#EXTINF:-1 tvg-id="" tvg-name="UK: TNT SPORT 10 HD" tvg-logo="https://img01.products.bt.co.uk/content/dam/bt/portal/images/logos/channel-logo/full-logo/2022/BTSPORT_10_2022_WHITE_RGB.png" group-title="PREMIUM SPORT CSATORNÁK",UK: TNT SPORT 10 HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/133767
+#EXTINF:-1 tvg-id="" tvg-name="UK VIP: BBC Red Button 1 FHD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/BBC_Red_Button_2021.svg/390px-BBC_Red_Button_2021.svg.png" group-title="PREMIUM SPORT CSATORNÁK",UK VIP: BBC Red Button 1 FHD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/133766
+#EXTINF:-1 tvg-id="" tvg-name="UK: BOXNATION FHD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/c/c8/BoxNation2014Logo.png" group-title="PREMIUM SPORT CSATORNÁK",UK: BOXNATION FHD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/133765
+#EXTINF:-1 tvg-id="" tvg-name="UK: Eurosport 2 FHD" tvg-logo="https://media.info/i/lf/0/1447433758/1150.png" group-title="PREMIUM SPORT CSATORNÁK",UK: Eurosport 2 FHD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/133764
+#EXTINF:-1 tvg-id="" tvg-name="UK: Eurosport1 FHD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Eurosport_1_Logo_2015.svg/2560px-Eurosport_1_Logo_2015.svg.png" group-title="PREMIUM SPORT CSATORNÁK",UK: Eurosport1 FHD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/133763
+#EXTINF:-1 tvg-id="" tvg-name="UK: LFC TV" tvg-logo="https://s3-eu-west-1.amazonaws.com/static.media.info/l/o/1/1442.1642633783.png" group-title="PREMIUM SPORT CSATORNÁK",UK: LFC TV
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/133760
+#EXTINF:-1 tvg-id="" tvg-name="UK VIP: MUTV FHD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/b/b8/MUTV_logo.png" group-title="PREMIUM SPORT CSATORNÁK",UK VIP: MUTV FHD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/133759
+#EXTINF:-1 tvg-id="" tvg-name="UK: RACING TV FHD" tvg-logo="https://tauntonracecourse.co.uk/wp-content/uploads/2017/11/racing-uk-logo-v2.png" group-title="PREMIUM SPORT CSATORNÁK",UK: RACING TV FHD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/133758
+#EXTINF:-1 tvg-id="" tvg-name="UK: UFC FIGHT PASS FHD" tvg-logo="https://ufc-video.s3.amazonaws.com/image/logos/UFC_FIGHTPASS_LOGO_F.PNG" group-title="PREMIUM SPORT CSATORNÁK",UK: UFC FIGHT PASS FHD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/133757
+#EXTINF:-1 tvg-id="" tvg-name="UK VIP: Viaplay Sports 1 FHD" tvg-logo="https://ik.imagekit.io/tp/20220201-viaplay-logo.png" group-title="PREMIUM SPORT CSATORNÁK",UK VIP: Viaplay Sports 1 FHD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/133756
+#EXTINF:-1 tvg-id="" tvg-name="UK: Viaplay Sports 1 HD" tvg-logo="https://ik.imagekit.io/tp/20220201-viaplay-logo.png" group-title="PREMIUM SPORT CSATORNÁK",UK: Viaplay Sports 1 HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/133755
+#EXTINF:-1 tvg-id="" tvg-name="UK VIP: VIaplay Sports 2 FHD" tvg-logo="https://ik.imagekit.io/tp/20220201-viaplay-logo.png" group-title="PREMIUM SPORT CSATORNÁK",UK VIP: VIaplay Sports 2 FHD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/133754
+#EXTINF:-1 tvg-id="" tvg-name="UK: Viaplay Sports 2 FHD" tvg-logo="https://ik.imagekit.io/tp/20220201-viaplay-logo.png" group-title="PREMIUM SPORT CSATORNÁK",UK: Viaplay Sports 2 FHD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/133753
+#EXTINF:-1 tvg-id="" tvg-name="UK: Viaplay Xtra FHD" tvg-logo="https://images.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/channel/23723282-20e6-56f1-896e-782312d89d18.png" group-title="PREMIUM SPORT CSATORNÁK",UK: Viaplay Xtra FHD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/133752
+#EXTINF:-1 tvg-id="" tvg-name="UK: Viaplay Xtra HD" tvg-logo="https://images.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/channel/23723282-20e6-56f1-896e-782312d89d18.png" group-title="PREMIUM SPORT CSATORNÁK",UK: Viaplay Xtra HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/133751
+#EXTINF:-1 tvg-id="" tvg-name="Harmadik fél (2014)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qdOkJ0nvS9agH28lUh9FZwIbLFz.jpg" group-title="® ROMANTIKUS ®",Harmadik fél (2014)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/180188.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Az angol beteg (1996)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/r3ZCZKAmeObOW0Wpz6K5ESnYkY1.jpg" group-title="® HÁBORUS ®",Az angol beteg (1996)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/180187.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Utazás Dardzsilingbe (2007)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/giD1EXxwPSWrR0JowmzNCb6zi5W.jpg" group-title="® KALAND ®",Utazás Dardzsilingbe (2007)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/180186.mp4
+#EXTINF:-1 tvg-id="" tvg-name="A herceg karácsonya (2023)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xXAfoerUWcVaaQhgv2z3e4Fsvzq.jpg" group-title="® KARÁCSONYI ®",A herceg karácsonya (2023)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/180185.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Kihallgatás (1989)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/diRFffvdByzXJySKniYeFPKuwbs.jpg" group-title="® THRILLER ®",Kihallgatás (1989)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/180184.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Ne oldozz el! (2024)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zZHnU5y2I6JbgRSDBT3HxnzYkFK.jpg" group-title="® HORROR ®",Ne oldozz el! (2024)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/180183.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Egy régi karácsonyi hagyomány (2024)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ulUCXhT0tIyO4SePZOrMtnAQY5p.jpg" group-title="® KARÁCSONYI ®",Egy régi karácsonyi hagyomány (2024)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/180182.mp4
+#EXTINF:-1 tvg-id="" tvg-name="London Calling (2026)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cpQ4VxBJO7vGV3IUdKzSNf4tH9V.jpg" group-title="® 2026 ®",London Calling (2026)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/180181.mp4
+#EXTINF:-1 tvg-id="" tvg-name="A fény birodalma (2022)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7r9iXHYCbaXi9c4fxa0puZmwdN8.jpg" group-title="® DRÁMA ®",A fény birodalma (2022)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/180180.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Fekete zsaru (2017)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bzKMVtFmKOs35bs5vObCY2s2TMJ.jpg" group-title="® DRÁMA ®",Fekete zsaru (2017)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/180179.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Soha ki nem alvó fény (2026)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/Do4Qdsgsxsf6lxgLVctLQ0vKzH.jpg" group-title="® 2026 ®",Soha ki nem alvó fény (2026)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/180178.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Fehér csiga (2026)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/83rYcR2iGAiYIvGrn67OmitMABw.jpg" group-title="® 2026 ®",Fehér csiga (2026)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/180106.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Karácsonyi rémálom (2008)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qEZVYAFadFuSXRQNukgDT4qfYaq.jpg" group-title="® THRILLER ®",Karácsonyi rémálom (2008)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/180105.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Tyson Fury (2026)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wAffyCmjFZOI3uvmVvpg7Lz8Yn5.jpg" group-title="® 2026 ®",Tyson Fury (2026)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/180104.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Az informátorok (2008)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sL0A1PBvUJ7PRjgy74ZJF63Xex9.jpg" group-title="® THRILLER ®",Az informátorok (2008)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/180103.mp4
+#EXTINF:-1 tvg-id="" tvg-name="A titkos ajtó (2004)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6IkHjtK3H41ZSnRKdaNinOvH5Tt.jpg" group-title="® DRÁMA ®",A titkos ajtó (2004)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/180102.mp4
+#EXTINF:-1 tvg-id="" tvg-name="A gyermek (2026)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/eEdONSVZOE4PanWM8QeRGK0tx2A.jpg" group-title="® 2026 ®",A gyermek (2026)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/180101.mp4
+#EXTINF:-1 tvg-id="" tvg-name="A Robinson család (1960)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/Aa0pc78DbX9zww057mZZXrjBLkV.jpg" group-title="® KALAND ®",A Robinson család (1960)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/180100.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Street Fighter (2026)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg" group-title="® 2026 ®",Street Fighter (2026)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/180099.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Scooby-Doo Hollywoodba megy (1979)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/t0DDWZVOyRjrpotc2qOvcFsRryp.jpg" group-title="® RAJZFILMEK ®",Scooby-Doo Hollywoodba megy (1979)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/180098.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Quasimodo, Párizs lelke (2026)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jxktlYmmMH2zITr5uONCYibd8le.jpg" group-title="® 2026 ®",Quasimodo, Párizs lelke (2026)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/180097.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Ismerős játékok (2002)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bDs6h5waJxxCE2JaTlzdKMObrLD.jpg" group-title="® THRILLER ®",Ismerős játékok (2002)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/180096.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Mickey: Reszkessetek, betörők! (2026)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/opCm66Xao6ETuEsEwR4IGrbnf0j.jpg" group-title="® 2026 ®",Mickey: Reszkessetek, betörők! (2026)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/180095.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Fürge: A bátor rénszarvas, aki megváltoztatta a karácsonyt (2026)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/u0nsJsboJgWC9Ys4FHTmCqqGHb3.jpg" group-title="® 2026 ®",Fürge: A bátor rénszarvas, aki megváltoztatta a karácsonyt (2026)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/180094.mp4
+#EXTINF:-1 tvg-id="" tvg-name="A sötétség úrnője (2026)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8l2g4NZLxLvLaz7c66yAXX7PMOB.jpg" group-title="® 2026 ®",A sötétség úrnője (2026)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/180093.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Amerikai pszichó (2000)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/h0Qgq8WZKBRwDzrOYXuoMonc5VP.jpg" group-title="® THRILLER ®",Amerikai pszichó (2000)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/180092.mp4
+#EXTINF:-1 tvg-id="" tvg-name="A leghalalosabb vulkanok - Keszenletben" tvg-logo="" group-title="® DOKUMENTUM ®",A leghalalosabb vulkanok - Keszenletben
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/180091.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Egy kutya hazatér (2019)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gc4pRzxwrlW76SwLwWOXq9XUHaO.jpg" group-title="® CSALÁDI  ®",Egy kutya hazatér (2019)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/180090.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Elvarratlan szál (2026)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/d7UZp9QKmAsG7fUqvRdLf4tVe5z.jpg" group-title="® 2026 ®",Elvarratlan szál (2026)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179974.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Duzzogi hal kalandjai (2026)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nLhJV4jgPh5lRslX2c43uXuqhtE.jpg" group-title="® 2026 ®",Duzzogi hal kalandjai (2026)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179973.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Beteg ötlet (2026)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/27Vfxana4CdCYx22QGBwmPipyiD.jpg" group-title="® 2026 ®",Beteg ötlet (2026)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179972.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Életfutár (2026)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mu7PgucDfnhbd8YFSOpO6IvdgxN.jpg" group-title="® 2026 ®",Életfutár (2026)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179971.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Gyilkos iroda (2014)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wgg7l6cCZvRFSh8j23cgyxYtvVW.jpg" group-title="® THRILLER ®",Gyilkos iroda (2014)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179970.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Los Angeles-i tündérmese (2004)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/m5wQhhSuq1WdM78uVJrDQkIPRL3.jpg" group-title="® CSALÁDI  ®",Los Angeles-i tündérmese (2004)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179969.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Az utolsó mérkőzés (2026)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/m3q1NdPeWMCO3WKcn9vLl8G5J4M.jpg" group-title="® 2026 ®",Az utolsó mérkőzés (2026)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179934.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Élet-halál tánc (1987)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/Tr0GSshJUqH21tGLzyXPkf7A6F.jpg" group-title="® THRILLER ®",Élet-halál tánc (1987)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179933.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Édenkert a sikátorban (1978)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nNpIkSK1ZbNlGEH8FsZgkVFBgXX.jpg" group-title="® AKCIÓ  ®",Édenkert a sikátorban (1978)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179932.mp4
+#EXTINF:-1 tvg-id="" tvg-name="A másik mami (2026)  (Mozis Hang)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sZiHoxuQKW02qd1cUVYbbMFj41T.jpg" group-title="® MOZIS MINŐSÉGŰ FILMEK ®",A másik mami (2026)  (Mozis Hang)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179888.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Tom Clancy: Jack Ryan Szellemháború (2026)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uJOfOqWKJmyABSEaV2mD9TEMN1T.jpg" group-title="® 2026 ®",Tom Clancy: Jack Ryan Szellemháború (2026)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179887.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Rob Lowe: The Outsider (2026)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dydflxYhZ0UCS5gaz8iCKFcEAvE.jpg" group-title="® 2026 ®",Rob Lowe: The Outsider (2026)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179884.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Az utolsó rendelés (2026)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ept9ZKHko1JbYPHEUxMK9cf6tzy.jpg" group-title="® 2026 ®",Az utolsó rendelés (2026)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179883.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Harold és Maude (1971)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ckmG9aSgSEyOYnK6a4pqom6srMY.jpg" group-title="® DRÁMA ®",Harold és Maude (1971)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179877.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Segítség, elraboltam magam! (1997)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ttGJoZXMI6wGzBaV1tkChAtsSGo.jpg" group-title="® AKCIÓ  ®",Segítség, elraboltam magam! (1997)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179876.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Retkes verdák rémei (1976)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tYEVdYxczug1OBnKRYast9ofMrs.jpg" group-title="® VIGJÁTÉK ®",Retkes verdák rémei (1976)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179875.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Jane Austen magánélete (2007)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4FIUdxBziRyEIR8Ph0pWvVcDDee.jpg" group-title="® ROMANTIKUS ®",Jane Austen magánélete (2007)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179874.mp4
+#EXTINF:-1 tvg-id="" tvg-name="A hetedik fiú (2014)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sRSCNKjbN6rEPmWwbdbRcoqNVB4.jpg" group-title="® KALAND ®",A hetedik fiú (2014)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179857.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Szerelem kerülőúton  (2026)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/95K1Y96ELBDL3M8kyTVb5wocCtX.jpg" group-title="® 2026 ®",Szerelem kerülőúton  (2026)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179856.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Chiara (2026)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9RBmF9jjnnB33m2znLfYaAM6Qwc.jpg" group-title="® 2026 ®",Chiara (2026)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179855.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Szamurájok és banditák (1978)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cPEWDs3o0lrip39gg1zAhXhbTcn.jpg" group-title="® AKCIÓ  ®",Szamurájok és banditák (1978)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179854.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Segítség, apa lettem! (2000)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pgPxf36gvRGgwOpZJJ7KzuGYi2n.jpg" group-title="® VIGJÁTÉK ®",Segítség, apa lettem! (2000)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179837.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Nico (1988)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gKPpsJzW0VPWVP5ptwu6TG3Cx9B.jpg" group-title="® AKCIÓ  ®",Nico (1988)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179836.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Tragacsparádé (1980)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xkWTB1MCBaRKffbWGCnMAp9lbCT.jpg" group-title="® VIGJÁTÉK ®",Tragacsparádé (1980)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179809.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Tolcsvay  Tolcsvay - Oriaskoncert a Budapest Sportcsarnokban (1994)" tvg-logo="https://lens.usercontent.google.com/banana?agsi=CmdnbG9iYWw6OjAwMDA1NWNmZWM3MDAyNmQ6MDAwMDAwZWI6MTplYTA2YTY0OTUyMmFhZjFlOjAwMDA1NWNmZWM3MDAyNmQ6MDAwMDA1MmQ4MGYwMzM2ODowMDA2NjBkZGQwZGU0OWZmEAIYASIKaW1hZ2UvanBlZw==" group-title="® DOKUMENTUM ®",Tolcsvay  Tolcsvay - Oriaskoncert a Budapest Sportcsarnokban (1994)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179808.mp4
+#EXTINF:-1 tvg-id="" tvg-name="The Odyssey: The Making of an Epic (2026)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nEWsCyE488tG85P8Cg3HbVbMvqQ.jpg" group-title="® 2026 ®",The Odyssey: The Making of an Epic (2026)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179807.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Karate kölyök 2. (1986)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dKyOFJqfiKGnPm8taC3rfplBNRC.jpg" group-title="® AKCIÓ  ®",Karate kölyök 2. (1986)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179806.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Jade (2024)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vNEdHgeTFDdK0plI9LTEOMeVveA.jpg" group-title="® 2024 ®",Jade (2024)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179805.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Insidious – Köztünk járnak (2026)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qGJ1WZn9krOVKhbERIoZHd7k7fV.jpg" group-title="® 2026 ®",Insidious – Köztünk járnak (2026)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179804.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Szemekbe zárt titkok (2009)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vtjuUUdKyDhrF8Oca5cg3wZfSqW.jpg" group-title="® DRÁMA ®",Szemekbe zárt titkok (2009)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179803.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Az alattvaló (1951)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zhSrXYGgDOqjnYuuK0GI4cOa0Gm.jpg" group-title="® DRÁMA ®",Az alattvaló (1951)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179802.mp4
+#EXTINF:-1 tvg-id="" tvg-name="StreetDance 2 (2012)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bwg8qnQKAbT3EJubK8qyWfi9hTl.jpg" group-title="® ROMANTIKUS ®",StreetDance 2 (2012)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179792.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Foglalkozása: Fejvadász (1987)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6jCrAVg3lVuh99OhC0la5Wx9zf3.jpg" group-title="® AKCIÓ  ®",Foglalkozása: Fejvadász (1987)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179776.mp4
+#EXTINF:-1 tvg-id="" tvg-name="A három vak egér (1936)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5LbmlrnuGpubP7FoWdJlo72eWtJ.jpg" group-title="® RAJZFILMEK ®",A három vak egér (1936)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179774.mp4
+#EXTINF:-1 tvg-id="" tvg-name="The Old Mill (1937)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9AeBR5ZhhuNM3PsBuR0d6EL3ejL.jpg" group-title="® RAJZFILMEK ®",The Old Mill (1937)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179773.mp4
+#EXTINF:-1 tvg-id="" tvg-name="A tavasz istennője  (1934)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tGWnxK5ziYAlPsYtAfuUQamIkVx.jpg" group-title="® RAJZFILMEK ®",A tavasz istennője  (1934)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179772.mp4
+#EXTINF:-1 tvg-id="" tvg-name="A gonosz fekete farkas (1934)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5TOt2y58JB5pD1hbnWIEGZOo6OG.jpg" group-title="® RAJZFILMEK ®",A gonosz fekete farkas (1934)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179771.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Solo - A tökéletes fegyver (1996)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mCoEhxulbbr9lJXLZFy5rBQHOGL.jpg" group-title="® AKCIÓ  ®",Solo - A tökéletes fegyver (1996)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179770.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Rákóczi hadnagya (1954)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/31Cb8lDS544RnvLPko0eb6j0Mih.jpg" group-title="® MAGYAR  FILMEK ®",Rákóczi hadnagya (1954)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179769.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Államfők (2026)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/d3e4lOcCxLgmwU7WjnBD8B4POEt.jpg" group-title="® 2026 ®",Államfők (2026)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179768.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Three Day Millionaire (2022)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sCZoB3PI46ptoTgahkh43jeae85.jpg" group-title="® VIGJÁTÉK ®",Three Day Millionaire (2022)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179767.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Lakoma (2014)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6hAgSxgd2YIK5pYhwowtnlGpwbe.jpg" group-title="® RAJZFILMEK ®",Lakoma (2014)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179766.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Casablanca (1943)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/z8ZUUTNCTq3DNKzZd3XhGBicCNw.jpg" group-title="® ROMANTIKUS ®",Casablanca (1943)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179765.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Busters Big Halloween Adventure" tvg-logo="https://lens.usercontent.google.com/banana?agsi=CmdnbG9iYWw6OjAwMDA1NWNmZWM3MDAyNmQ6MDAwMDAwZWI6MTpiY2MwZGQyNzA4NTdlNWM5OjAwMDA1NWNmZWM3MDAyNmQ6MDAwMDA1MmQ4MGYwMzM2ODowMDA2NjBkMTMyMTFiZWZmEAIYASIKaW1hZ2UvanBlZw==" group-title="® RAJZFILMEK ®",Busters Big Halloween Adventure
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179764.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Buster Saves Christmas (2021)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8Iw5tvOhj2gJSZw0yg7KY4J5ura.jpg" group-title="® RAJZFILMEK ®",Buster Saves Christmas (2021)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179763.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Jancsi és Juliska újabb kalandja (1932)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/s6fID4gOlnuY8Cm5iQpoDXjDxEv.jpg" group-title="® RAJZFILMEK ®",Jancsi és Juliska újabb kalandja (1932)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179762.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Az elnök tortája (2026)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2dT8OXMZHy6MgoErUdCqBLRr3lb.jpg" group-title="® 2026 ®",Az elnök tortája (2026)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179721.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Dragon Kingdom (2018)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4kWGZYrTqBRsPIsnZmV3DzJtTi9.jpg" group-title="® SCI-FI ®",Dragon Kingdom (2018)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179720.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Normal (2026)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bIwQxcZl2CdyhVRNDtQl36YCZVr.jpg" group-title="® 2026 ®",Normal (2026)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179719.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Bazi nagy görög lagzi 3 (2023)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jNQvZlnrhYEVTF6hou1H9obmEFa.jpg" group-title="® VIGJÁTÉK ®",Bazi nagy görög lagzi 3 (2023)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179718.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Bazi nagy görög lagzi (2002)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jfoWLaJizhLTObEqnGyzGVM3K98.jpg" group-title="® VIGJÁTÉK ®",Bazi nagy görög lagzi (2002)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179717.mp4
+#EXTINF:-1 tvg-id="" tvg-name="A szikla (2026)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/aLdkm1UlVsyjstUSv1FiceLFJAb.jpg" group-title="® 2026 ®",A szikla (2026)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179665.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Szürke zóna (2026)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/i0doR7wsRtqDtnXN8kZPOrLNxF8.jpg" group-title="® 2026 ®",Szürke zóna (2026)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179664.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Mocskos játszma (2026)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kRqxWImqOJyOAk1Rg6gYjfl3mxL.jpg" group-title="® 2026 ®",Mocskos játszma (2026)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179663.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Herceg a vásznon (2022)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vbNrQ7zH7vyTo99Mjkj7E3gwt7Q.jpg" group-title="® CSALÁDI  ®",Herceg a vásznon (2022)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179662.mp4
+#EXTINF:-1 tvg-id="" tvg-name="On Behalf of My Son (2026)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/z8whdMy00gGskrqSfeuGfE98pGH.jpg" group-title="® 2026 ®",On Behalf of My Son (2026)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179661.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Mostohatestvérek (2026)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rZmdm70Li2znSd9N4ZyrMkoKWkw.jpg" group-title="® 2026 ®",Mostohatestvérek (2026)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179660.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Primetime Preacher$ (2026)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ilFRKYUhsYyW0mpSifpFZmpR9yo.jpg" group-title="® 2026 ®",Primetime Preacher$ (2026)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179659.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Perfect Liars (2026)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/efIgLApItIC4DUY60MGCpFOGcVw.jpg" group-title="® 2026 ®",Perfect Liars (2026)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179658.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Normal (2026)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bIwQxcZl2CdyhVRNDtQl36YCZVr.jpg" group-title="® 2026 ®",Normal (2026)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179657.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Myth: A Frozen Tale (2021)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/woq39eRzW88dQVfIUS4kcYFpL0f.jpg" group-title="® RAJZFILMEK ®",Myth: A Frozen Tale (2021)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179656.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Bélyeg (2026)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oaf0rQz9gXoK1YjYxJVeoYlHlHS.jpg" group-title="® 2026 ®",Bélyeg (2026)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179655.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Rememory (2017)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qz3mvkpTOQOEqzxenvaaObOMarj.jpg" group-title="® SCI-FI ®",Rememory (2017)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179654.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Visszatérés (Kicsi, de nagyon erős 2.) (1999)" tvg-logo="https://lens.usercontent.google.com/banana?agsi=CmdnbG9iYWw6OjAwMDA1NWNmZWM3MDAyNmQ6MDAwMDAwZWI6MTo2NmM0NDU3ZmVhMTQyYWRmOjAwMDA1NWNmZWM3MDAyNmQ6MDAwMDA1MmQ4MGYwMzM2ODowMDA2NjBhZTZmYTRmNmJmEAIYASIKaW1hZ2UvanBlZw==" group-title="® MAGYAR  FILMEK ®",Visszatérés (Kicsi, de nagyon erős 2.) (1999)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179497.mp4
+#EXTINF:-1 tvg-id="" tvg-name="A három kisfarkas (1936)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/AsoHl5o6ewvrlL5y38gQLNHj46A.jpg" group-title="® RAJZFILMEK ®",A három kisfarkas (1936)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179496.mp4
+#EXTINF:-1 tvg-id="" tvg-name="A kicsi kocsi kalandjai (1968)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mwnbvWzjx8yxJ4wUACDTXTRSlOy.jpg" group-title="® CSALÁDI  ®",A kicsi kocsi kalandjai (1968)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179495.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Az ifjú farkasember 2. (1987)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/unfbmoUTIsQzQF09RJZVN1GKr6b.jpg" group-title="® VIGJÁTÉK ®",Az ifjú farkasember 2. (1987)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179494.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Ricky Stanicky (2024)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vF9ND67IA1gKt0KC4UuojRYAMHL.jpg" group-title="® VIGJÁTÉK ®",Ricky Stanicky (2024)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179493.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Have We Met This Christmas? (2026)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8zmJbO0UmWWnM2KL5QAorRskYvi.jpg" group-title="® 2026 ®",Have We Met This Christmas? (2026)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179492.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Szellem a zárkában (2026)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yl2LViGpdsBMNDDvtzDPIKhfnBw.jpg" group-title="® 2026 ®",Szellem a zárkában (2026)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179491.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Szex, barátság, telefon (2012)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/y7VHOqmuWEFn4BhPCzcUp153uVs.jpg" group-title="® VIGJÁTÉK ®",Szex, barátság, telefon (2012)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179490.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Fargo (1996)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/eoRV4D5n6KjSFzCxb5qn4GooMnj.jpg" group-title="® THRILLER ®",Fargo (1996)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179489.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Challenger (1990)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rAJoKxf2BNkQt5SuNW47yXVPdBw.jpg" group-title="® DRÁMA ®",Challenger (1990)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179488.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Az 57-es utas (1992)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bf7GOwae1aUDq1xCL6Q9kUclMzy.jpg" group-title="® AKCIÓ  ®",Az 57-es utas (1992)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179487.mp4
+#EXTINF:-1 tvg-id="" tvg-name="A harc királynői - Róma női gladiátorai (2026)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gXIf3JY7qEmjqXU1BB4M6UQ8CFe.jpg" group-title="® 2026 ®",A harc királynői - Róma női gladiátorai (2026)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179486.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Birkakrimi (2026)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9iBrvdvHV4EmtqtvDCJKX1Asv9Y.jpg" group-title="® 2026 ®",Birkakrimi (2026)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179480.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Hátsó ablak (1954)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rYcPiJR0xlK9YoWcxigABgQYFqN.jpg" group-title="® THRILLER ®",Hátsó ablak (1954)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179479.mp4
+#EXTINF:-1 tvg-id="" tvg-name="A mesterterv (2026)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vue4MsE0OHyepupLW1y0IbtjiNg.jpg" group-title="® 2026 ®",A mesterterv (2026)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179478.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Hogyan tudnék élni nélküled? (2024)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8tP38YfXOrQWTrrUSHXWZwWl49k.jpg" group-title="® MAGYAR  FILMEK ®",Hogyan tudnék élni nélküled? (2024)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179477.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Mistletoe Match (2022)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/472fqsf9MxWM9n5Z1P1ecSvvTDu.jpg" group-title="® KARÁCSONYI ®",Mistletoe Match (2022)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179476.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Magyar Passió (2021)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kPo2q1hHhUbTp4ZIAM8HkVv3yBv.jpg" group-title="® MAGYAR  FILMEK ®",Magyar Passió (2021)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179475.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Örömapa (1991)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jU5Z5szGLuUQyCTmd6eZIufKAl.jpg" group-title="® VIGJÁTÉK ®",Örömapa (1991)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179474.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Batman és Robin (1997)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wd0qbY0600hkwcIgAfyoYn1nTJ8.jpg" group-title="® BATMAN (1989–1997) GYŰJTEMÉNY ®",Batman és Robin (1997)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179473.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Wayne világa 2. (1993)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fMGeygDHYmdkOAy9L3y3MMYfiC6.jpg" group-title="® VIGJÁTÉK ®",Wayne világa 2. (1993)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179472.mp4
+#EXTINF:-1 tvg-id="" tvg-name="A bontóbrigád (2026)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/Annp4BfT2rxVmcezN44yQ4hUAfJ.jpg" group-title="® 2026 ®",A bontóbrigád (2026)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179471.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Rémálom az egyetemen (2017)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nbaFy8V8njHz5DIJ0TmEUfQevoh.jpg" group-title="® THRILLER ®",Rémálom az egyetemen (2017)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179470.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Rideg mennyország (1992)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9KV2mmNAcSLFfKNmrxD6v0k0cq2.jpg" group-title="® THRILLER ®",Rideg mennyország (1992)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179469.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Bele a tököm (2026)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/l3726nLCXCXNu3FJ8pKjQM8gdhd.jpg" group-title="® 2026 ®",Bele a tököm (2026)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179468.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Odüsszeia (2026)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/l1Y73TUlg8tC2lcPwexAOGesSVS.jpg" group-title="® 2026 ®",Odüsszeia (2026)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179462.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Moderato cantabile (1960)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ct044lhpP7gu8iIqawkkbNzYrnN.jpg" group-title="® DRÁMA ®",Moderato cantabile (1960)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179461.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Magyar menyegző (2026)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cZwpLDdsnEKNNAmnHYtR1tRpvoz.jpg" group-title="® 2026 ®",Magyar menyegző (2026)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179460.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Madden (2026)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bRa83oPFFPqaAF3wrpVWPqqfFel.jpg" group-title="® 2026 ®",Madden (2026)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179459.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Égiháború (1965)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nY6P4z6QpJHkVlSnf9onpx1kDE0.jpg" group-title="® VIGJÁTÉK ®",Égiháború (1965)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179458.mp4
+#EXTINF:-1 tvg-id="" tvg-name="A bűvös árkánum (1996)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zgzIutzBKzaEqKW4U1w3hqCtjJ6.jpg" group-title="® HORROR ®",A bűvös árkánum (1996)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179457.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Tényleg több mint testőr (2026)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vtElWckv0b7XvNG5NdU14CZt5Sn.jpg" group-title="® 2026 ®",Tényleg több mint testőr (2026)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179456.mp4
+#EXTINF:-1 tvg-id="" tvg-name="A Mandzsúriai jelölt (2004)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7zyeK1nx2UC0Zkd0yscDnpHGazy.jpg" group-title="® THRILLER ®",A Mandzsúriai jelölt (2004)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179443.mp4
+#EXTINF:-1 tvg-id="" tvg-name="A szerelem képlete (2026)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2kvSeIFNZwB2zTuoaz8AOnv9k5k.jpg" group-title="® 2026 ®",A szerelem képlete (2026)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179442.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Paradox Effect (2024)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/koJFEW997sLjpu4e7wmFioA2mhL.jpg" group-title="® AKCIÓ  ®",Paradox Effect (2024)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179441.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Mosquitoes (2026)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nAodhnficNzeTuwrxZpGI8XKirv.jpg" group-title="® 2026 ®",Mosquitoes (2026)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179440.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Egyensúlyban (2015)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/51tZneXPGr9v08TsKuLVEiCDaVJ.jpg" group-title="® DRÁMA ®",Egyensúlyban (2015)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179439.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Szakács a pácban (2000)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8NSB574PKty1hf7P7yoiZ0c3hSL.jpg" group-title="® VIGJÁTÉK ®",Szakács a pácban (2000)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179438.mp4
+#EXTINF:-1 tvg-id="" tvg-name="The Deal (2022)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yeqn2t4aadIvd4sgb73IOqqkLIL.jpg" group-title="® SCI-FI ®",The Deal (2022)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179437.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Sekély sírhant (1994)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4KMSQikI18WdQPRTpCpK02mVhp3.jpg" group-title="® THRILLER ®",Sekély sírhant (1994)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179436.mp4
+#EXTINF:-1 tvg-id="" tvg-name="A menedék illúziója (2026)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pQUMR4TUMZB6D9MnJLSbseVEjNV.jpg" group-title="® 2026 ®",A menedék illúziója (2026)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179435.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Russell Brand: Nyílt titok (2026)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rYhOUFkNRwD4ETV7BFcsID53yyi.jpg" group-title="® 2026 ®",Russell Brand: Nyílt titok (2026)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179434.mp4
+#EXTINF:-1 tvg-id="" tvg-name="LEGO Friends: Holiday Special (2021)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/urGae6maMWKWJuP17i2UeBh32tn.jpg" group-title="® RAJZFILMEK ®",LEGO Friends: Holiday Special (2021)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179433.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Mindörökké Batman (1995)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qHXsDNAAjmf3Jwoa6cu30GTvFdP.jpg" group-title="® BATMAN (1989–1997) GYŰJTEMÉNY ®",Mindörökké Batman (1995)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179432.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Azucsi: Az elveszett szamurájvár (2026)" tvg-logo="https://lens.usercontent.google.com/banana?agsi=CmdnbG9iYWw6OjAwMDA1NWNmZWM3MDAyNmQ6MDAwMDAwZWI6MToyOTdmODFkYTY4NDk3MmYxOjAwMDA1NWNmZWM3MDAyNmQ6MDAwMDA1MmQ4MGYwMzM2ODowMDA2NjA3YTRmZjU2YzhmEAIYASIKaW1hZ2UvanBlZw==" group-title="® 2026 ®",Azucsi: Az elveszett szamurájvár (2026)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179431.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Az utolsó napnyugta (1961)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mDD1VpDd4bitYX4AFr0zbg3W11V.jpg" group-title="® WESTERN ®",Az utolsó napnyugta (1961)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179417.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Szökésben (1994)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lXU2QscNVYdmOMloWB1oab2M5Bi.jpg" group-title="® AKCIÓ  ®",Szökésben (1994)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179416.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Zsarufrász (1974)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sM9YZqppgCfVtFRX1eAgaaeaJQx.jpg" group-title="® AKCIÓ  ®",Zsarufrász (1974)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179415.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Con Air - A fegyencjárat (1997)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/soLF8Ez6mConNzm4jZK5ZZIv6ld.jpg" group-title="® AKCIÓ  ®",Con Air - A fegyencjárat (1997)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179414.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Újra miénk az élet (2021)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zKnenwvQB6xA4mxc8zxL2S8qVbR.jpg" group-title="® RAJZFILMEK ®",Újra miénk az élet (2021)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179365.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Komfortos mennyország (2009)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hMHXoUyj9nvoDxrPpOjYlE4V2pp.jpg" group-title="® DRÁMA ®",Komfortos mennyország (2009)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179364.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Mocskos zsaruk (1999)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/e822earYfkme7Eb7nI3S0xOiyj8.jpg" group-title="® AKCIÓ  ®",Mocskos zsaruk (1999)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179363.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Az orosz bárka (2002)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8qAGrA9cvv2ud9n514IUqbqRlI1.jpg" group-title="® DRÁMA ®",Az orosz bárka (2002)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179362.mp4
+#EXTINF:-1 tvg-id="" tvg-name="A Nemzet aranya (2004)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wjiTwMwcAxLKUJfZqcKnXKwM1bB.jpg" group-title="® KALAND ®",A Nemzet aranya (2004)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179361.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Fekete dicsőség (2006)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4UtDDmYcjPILH7PRdcmCOuJROVU.jpg" group-title="® DRÁMA ®",Fekete dicsőség (2006)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179360.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Lebegj (2019)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mgwObpU1NCXfPqF7ZaTpi80mxsF.jpg" group-title="® RAJZFILMEK ®",Lebegj (2019)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179359.mp4
+#EXTINF:-1 tvg-id="" tvg-name="A fától távol (2021)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/winlyXb7d7bXcdkthZmi3iEaztK.jpg" group-title="® RAJZFILMEK ®",A fától távol (2021)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179358.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Huncut világ (1992)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/thwExmrU2VFIVOH809kTa09RYYJ.jpg" group-title="® RAJZFILMEK ®",Huncut világ (1992)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179357.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Borrego (2022)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kPzQtr5LTheO0mBodIeAXHgthYX.jpg" group-title="® THRILLER ®",Borrego (2022)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179356.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Vægtløs (2026)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xGH2uMR8i5Hb0SA9Y9hzPPcT0d9.jpg" group-title="® 2026 ®",Vægtløs (2026)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179344.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Univerzum - Worthi-to - Ahol talalkozik az ember es a termeszet (2026)" tvg-logo="https://lens.usercontent.google.com/banana?agsi=CmdnbG9iYWw6OjAwMDA1NWNmZWM3MDAyNmQ6MDAwMDAwZWI6MTo1NjdkMDM4YjQwMGNmYmFmOjAwMDA1NWNmZWM3MDAyNmQ6MDAwMDA1MmQ4MGYwMzM2ODowMDA2NjA0NDYzNWQ4ZTdmEAIYASIKaW1hZ2UvanBlZw==" group-title="® 2026 ®",Univerzum - Worthi-to - Ahol talalkozik az ember es a termeszet (2026)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179343.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Törd meg az átkot! (2024)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yvKMYcUKcN9U6XE9SUYJtDoGgl4.jpg" group-title="® VIGJÁTÉK ®",Törd meg az átkot! (2024)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179342.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Az igazak (1983)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/IaIqqVzOogpA4xqPNSMTJHYlYl.jpg" group-title="® DRÁMA ®",Az igazak (1983)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179341.mp4
+#EXTINF:-1 tvg-id="" tvg-name="A tuti balhé (1993)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/a58k0YaGZGLOFWAjxMqjJdgmN56.jpg" group-title="® AKCIÓ  ®",A tuti balhé (1993)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179340.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Fogd a nőt és fuss (1991)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dMUDdB5yIuRL7VBaD4eVLYgmid7.jpg" group-title="® MUSICAL ®",Fogd a nőt és fuss (1991)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179339.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Bálnadal (2026)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/996E3d6FnhsBckTF8vomTf7eEtg.jpg" group-title="® 2026 ®",Bálnadal (2026)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179338.mp4
+#EXTINF:-1 tvg-id="" tvg-name="A tücsök és a hangyák (1934)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bW0PamQXkRbb3J2ZNXlr0KShMjh.jpg" group-title="® RAJZFILMEK ®",A tücsök és a hangyák (1934)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179337.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Sam (2015)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2RDqURtwcf90OuAUegSDFCHaP7t.jpg" group-title="® DRÁMA ®",Sam (2015)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179336.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Divatdiktátorok (1994)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7BWFmsO0hUg4pOFBqO3xrZeNpKg.jpg" group-title="® VIGJÁTÉK ®",Divatdiktátorok (1994)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179335.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Marslakó a mostohám (1988)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ekYEtYKLISr4esYPpJPGEmrbTbZ.jpg" group-title="® VIGJÁTÉK ®",Marslakó a mostohám (1988)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179334.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Muriel esküvője (1994)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/aqRRt6NJXoyJopeIHoqHccRTPee.jpg" group-title="® VIGJÁTÉK ®",Muriel esküvője (1994)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179333.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Előzés (1962)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wV3309TTRxa8BIRgT2ZQTgtAUUg.jpg" group-title="® DRÁMA ®",Előzés (1962)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179332.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Nashville szíve csücske (2026)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zhxlzxBlO1sWB1rPn7RmAoeQ2na.jpg" group-title="® 2026 ®",Nashville szíve csücske (2026)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179331.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Szex, barátság, telefon (2012)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/y7VHOqmuWEFn4BhPCzcUp153uVs.jpg" group-title="® VIGJÁTÉK ®",Szex, barátság, telefon (2012)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179330.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Expedicio: Megmenteni a tengereket (2026)" tvg-logo="https://lens.usercontent.google.com/banana?agsi=CmdnbG9iYWw6OjAwMDA1NWNmZWM3MDAyNmQ6MDAwMDAwZWI6MTo1MDAwODFiNjJmNWE5YzY3OjAwMDA1NWNmZWM3MDAyNmQ6MDAwMDA1MmQ4MGYwMzM2ODowMDA2NjA0NDhhOTJiOGJmEAIYASIKaW1hZ2UvanBlZw==" group-title="® 2026 ®",Expedicio: Megmenteni a tengereket (2026)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179329.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Esküvő után (2019)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/85Yvg2HIe2WThNP9M3sGblMZeBi.jpg" group-title="® DRÁMA ®",Esküvő után (2019)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179328.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Bosszúállók: Végjáték ráadás (2026)" tvg-logo="https://egermozi.hu/storage/vc03b04abfec4/movies/27/poster_original.jpg?size=poster_hi" group-title="® 2026 ®",Bosszúállók: Végjáték ráadás (2026)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179327.mp4
+#EXTINF:-1 tvg-id="" tvg-name="A Proud Család: Varázslatos karácsony (2026)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9nFa7GEw9FmZWn3gaFhLvVrhVDY.jpg" group-title="® 2026 ®",A Proud Család: Varázslatos karácsony (2026)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179326.mp4
+#EXTINF:-1 tvg-id="" tvg-name="A Csontbaro - Titkok (2026)" tvg-logo="https://lens.usercontent.google.com/banana?agsi=CmdnbG9iYWw6OjAwMDA1NWNmZWM3MDAyNmQ6MDAwMDAwZWI6MTozNWQ3YjIyZjBjNjk0Mjk5OjAwMDA1NWNmZWM3MDAyNmQ6MDAwMDA1MmQ4MGYwMzM2ODowMDA2NjA0NGEyMzFkYTJmEAIYASIKaW1hZ2UvanBlZw==" group-title="® DOKUMENTUM ®",A Csontbaro - Titkok (2026)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179325.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Hupikék törpikék 2 (2013)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oyjmiZNS6RrpdnyBVvL5Pct5m7C.jpg" group-title="® HUPIKÉK TÖRPIKÉK TRILOGIA ®",Hupikék törpikék 2 (2013)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179324.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Hupikék törpikék (2011)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3fzRHU89C4NUKOxIR9w1lJPQUju.jpg" group-title="® HUPIKÉK TÖRPIKÉK TRILOGIA ®",Hupikék törpikék (2011)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179323.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Zootropolis 2. (2025)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qamAIfq1Bcm8pUqbpwLD3lhObT2.jpg" group-title="® ZOOTROPOLIS TRILOGIA ®",Zootropolis 2. (2025)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179322.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Zootropolis – Állati nagy balhé (2016)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/to3qT3sSPbwwsuG8BOJGki2wOKv.jpg" group-title="® ZOOTROPOLIS TRILOGIA ®",Zootropolis – Állati nagy balhé (2016)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179321.mp4
+#EXTINF:-1 tvg-id="" tvg-name="X-Men 2. (2003)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pdHaj4b7awo1RCVZzYdT21Qb3BE.jpg" group-title="® X-MEN GYŰJTEMÉNY ®",X-Men 2. (2003)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179320.mp4
+#EXTINF:-1 tvg-id="" tvg-name="X-Men: Az Ellenállás vége (2006)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1eYF2toJoFGrfcHtbuVgoQ6Tdjz.jpg" group-title="® X-MEN GYŰJTEMÉNY ®",X-Men: Az Ellenállás vége (2006)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179319.mp4
+#EXTINF:-1 tvg-id="" tvg-name="X-Men: Az Elsők (2011)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4rdJqHHoDEjqawpgesoHuj5tUKl.jpg" group-title="® X-MEN GYŰJTEMÉNY ®",X-Men: Az Elsők (2011)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179318.mp4
+#EXTINF:-1 tvg-id="" tvg-name="X-Men: Az Eljövendő múlt napjai (2014)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yQQg2WMrMYrOGumc70X6y4aFo43.jpg" group-title="® X-MEN GYŰJTEMÉNY ®",X-Men: Az Eljövendő múlt napjai (2014)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179317.mp4
+#EXTINF:-1 tvg-id="" tvg-name="X-Men: Apokalipszis (2016)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/k9sIh3PdLrcVn2oMCE0haMAtxea.jpg" group-title="® X-MEN GYŰJTEMÉNY ®",X-Men: Apokalipszis (2016)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179316.mp4
+#EXTINF:-1 tvg-id="" tvg-name="X-Men: A Kívülállók (2000)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mqGSoqrRtz9cqKahOUU9nSSBNt9.jpg" group-title="® X-MEN GYŰJTEMÉNY ®",X-Men: A Kívülállók (2000)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179315.mp4
+#EXTINF:-1 tvg-id="" tvg-name="X-Men: Sötét Főnix (2019)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mL4yzIuN7yp1eU1nqH65LDSrWOi.jpg" group-title="® X-MEN GYŰJTEMÉNY ®",X-Men: Sötét Főnix (2019)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179314.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Rontó Ralph (2012)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8DZqeVU0rz6B8BWBn1fnLm3CDWZ.jpg" group-title="® RONTÓ RALPH TRILOGIA ®",Rontó Ralph (2012)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179313.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Ralph lezúzza a netet (2018)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uemEazZSg4jQOwfPJYK2ZQrRpgP.jpg" group-title="® RONTÓ RALPH TRILOGIA ®",Ralph lezúzza a netet (2018)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179312.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Wonder Woman 1984 (2020)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/z9hVW2JKLbWLFjYSbVyN6T1mYef.jpg" group-title="® WONDER WOMAN TRILOGIA ®",Wonder Woman 1984 (2020)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179311.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Wonder Woman (2017)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/aXcSoIB0iTEgths024uMxdCaF7u.jpg" group-title="® WONDER WOMAN TRILOGIA ®",Wonder Woman (2017)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179310.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Venom: Az utolsó menet (2024)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sRhv9KYAn9EvfshBofxzj9IXuIy.jpg" group-title="® VENOM TRILOGIA ®",Venom: Az utolsó menet (2024)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179309.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Venom 2.: Vérontó (2021)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vuKitL1x6eXPZHj8P2qdDhPoyYo.jpg" group-title="® VENOM TRILOGIA ®",Venom 2.: Vérontó (2021)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179308.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Venom (2018)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2uNW4WbgBXL25BAbXGLnLqX71Sw.jpg" group-title="® VENOM TRILOGIA ®",Venom (2018)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179307.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Underworld: A vérfarkasok lázadása (2009)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mwljWR3R8G6Yi2s2bR2zjHk2mJV.jpg" group-title="® UNDERWORLD GYŰJTEMÉNY ®",Underworld: A vérfarkasok lázadása (2009)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179306.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Underworld: Evolúció (2006)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ypvbNUdYlwUw3HGEaJ91zAj7BXU.jpg" group-title="® UNDERWORLD GYŰJTEMÉNY ®",Underworld: Evolúció (2006)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179305.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Underworld: Vérözön (2016)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ipqdboF8YH4C4wngK7g55lzazf4.jpg" group-title="® UNDERWORLD GYŰJTEMÉNY ®",Underworld: Vérözön (2016)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179304.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Underworld: Az ébredés (2012)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8Th1Dj3idJ8aMhXUXvqvvkGLkmX.jpg" group-title="® UNDERWORLD GYŰJTEMÉNY ®",Underworld: Az ébredés (2012)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179303.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Underworld (2003)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zsnQ41UZ3jo1wEeemF0eA9cAIU0.jpg" group-title="® UNDERWORLD GYŰJTEMÉNY ®",Underworld (2003)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179302.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Alkonyat (2008)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/31X8EzPdVYyDiOdu9vZsTIr3rIq.jpg" group-title="® ALKONYAT GYŰJTEMÉNY ®",Alkonyat (2008)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179301.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Alkonyat: Újhold (2009)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fEcB0IRb7xmQ2Hs0WrsQ6SAtFSC.jpg" group-title="® ALKONYAT GYŰJTEMÉNY ®",Alkonyat: Újhold (2009)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179300.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Alkonyat: Napfogyatkozás (2010)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qPMGANNB5C6YMZgWVUpf0ulWOll.jpg" group-title="® ALKONYAT GYŰJTEMÉNY ®",Alkonyat: Napfogyatkozás (2010)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179299.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Alkonyat: Hajnalhasadás - 2. rész (2012)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/h6z6S8geiAGI4we1fwOJdix5EHE.jpg" group-title="® ALKONYAT GYŰJTEMÉNY ®",Alkonyat: Hajnalhasadás - 2. rész (2012)
+http://royal-cdn.eu:8080/movie/GaraiErika/pJRGcUF/179298.mp4
