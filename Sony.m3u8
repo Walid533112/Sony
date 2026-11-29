@@ -915,3 +915,504 @@ http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/109693
 http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/110318
 #EXTINF:-1 tvg-id="golfchannel.fr" tvg-name="GOLF CHANNEL HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Golf_Channel_Logo.png/1200px-Golf_Channel_Logo.png" group-title="MAGYARORSZÁG",GOLF CHANNEL HD
 http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/134020
+
+#EXTINF:-1 tvg-id="" tvg-name="RTL+ 1 CSAK MECS IDO ALATT" tvg-logo="https://i.ibb.co/26RSDCh/RTL.jpg" group-title="MAGYARORSZÁG",RTL+ 1 CSAK MECS IDO ALATT
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/37771
+#EXTINF:-1 tvg-id="" tvg-name="RTL+ 2 CSAK MECS IDO ALATT" tvg-logo="https://i.ibb.co/26RSDCh/RTL.jpg" group-title="MAGYARORSZÁG",RTL+ 2 CSAK MECS IDO ALATT
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/58184
+#EXTINF:-1 tvg-id="skysportsfootball.uk" tvg-name="SKY SPORTS FOOTBALL FHD" tvg-logo="https://i.ibb.co/YyGgSX4/SKY-SPORTS-FOTBAL.jpg" group-title="MAGYARORSZÁG",SKY SPORTS FOOTBALL FHD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/76263
+#EXTINF:-1 tvg-id="skysportspremiereleague.uk" tvg-name="SKY SPORTS PREMIER LEAGUE FHD" tvg-logo="https://i.ibb.co/WkNWsct/SKY-SPORTS-PREMIERE.jpg" group-title="MAGYARORSZÁG",SKY SPORTS PREMIER LEAGUE FHD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/102113
+#EXTINF:-1 tvg-id="skysportf1.de" tvg-name="SKY SPORTS F1 FHD" tvg-logo="https://i.ibb.co/CHr57Q2/SKY-SPORTS-F1.jpg" group-title="MAGYARORSZÁG",SKY SPORTS F1 FHD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/120001
+#EXTINF:-1 tvg-id="animal.planet.hu" tvg-name="ANIMAL PLANET FHD" tvg-logo="https://i.ibb.co/yBcTWT8N/animal-planet-fhd.jpg" group-title="MAGYARORSZÁG",ANIMAL PLANET FHD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/28459
+#EXTINF:-1 tvg-id="AnimalPlanet.hu" tvg-name="ANIMAL PLANET HD" tvg-logo="https://i.ibb.co/C5mBGpDp/animal-planet-hd.jpg" group-title="MAGYARORSZÁG",ANIMAL PLANET HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/62727
+#EXTINF:-1 tvg-id="love.nature.hu" tvg-name="LOVE NATURE FHD" tvg-logo="https://i.ibb.co/XfWv1h9c/love-nature.jpg" group-title="MAGYARORSZÁG",LOVE NATURE FHD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/63971
+#EXTINF:-1 tvg-id="bbc.earth.hu" tvg-name="BBC EARTH HD" tvg-logo="https://i.ibb.co/v4FLcysk/BBC-HD.jpg" group-title="MAGYARORSZÁG",BBC EARTH HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/18250
+#EXTINF:-1 tvg-id="bbc.earth.hu" tvg-name="BBC EARTH SD" tvg-logo="https://i.ibb.co/G4vJLRR8/BBC.jpg" group-title="MAGYARORSZÁG",BBC EARTH SD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/88288
+#EXTINF:-1 tvg-id="spektrum.hu" tvg-name="SPEKTRUM HD" tvg-logo="https://i.ibb.co/0j7C7WZ1/SPEKTRUM-HD.jpg" group-title="MAGYARORSZÁG",SPEKTRUM HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/76468
+#EXTINF:-1 tvg-id="spektrum.hu" tvg-name="SPEKTRUM FHD" tvg-logo="https://i.ibb.co/kVTgJmXm/SPEKTRUM-FHD.jpg" group-title="MAGYARORSZÁG",SPEKTRUM FHD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/65512
+#EXTINF:-1 tvg-id="nat.geo.hu" tvg-name="NAT GEO FHD" tvg-logo="https://i.ibb.co/3ywxbnYN/NAT-GEO-FHD.jpg" group-title="MAGYARORSZÁG",NAT GEO FHD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/74405
+#EXTINF:-1 tvg-id="nat.geo.hu" tvg-name="NAT GEO HD" tvg-logo="https://i.ibb.co/Q1W7bX3/NAT-GEO-HD.jpg" group-title="MAGYARORSZÁG",NAT GEO HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/87842
+#EXTINF:-1 tvg-id="nat.geo.wild.hu" tvg-name="NAT GEO WILD FHD" tvg-logo="https://i.ibb.co/jkNyQyZL/NAT-GEO-WILD-FHD.jpg" group-title="MAGYARORSZÁG",NAT GEO WILD FHD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/48446
+#EXTINF:-1 tvg-id="national.geographic.wild.hu" tvg-name="NAT GEO WILD HD" tvg-logo="https://i.ibb.co/4RRnMTJz/NAT-GEO-WILD-HD.jpg" group-title="MAGYARORSZÁG",NAT GEO WILD HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/70803
+#EXTINF:-1 tvg-id="viasat.nature.hu" tvg-name="VIASAT NATURE FHD" tvg-logo="https://i.ibb.co/tPJms9NC/VIASAT-NATURE-FHD.jpg" group-title="MAGYARORSZÁG",VIASAT NATURE FHD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/112934
+#EXTINF:-1 tvg-id="viasat.nature.hu" tvg-name="VIASAT NATURE HD" tvg-logo="https://i.ibb.co/Q36r0dZD/VIASAT-NATURE-HD.jpg" group-title="MAGYARORSZÁG",VIASAT NATURE HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/20622
+#EXTINF:-1 tvg-id="viasat.history.hu" tvg-name="VIASAT HISTORY FHD" tvg-logo="https://i.ibb.co/VpQ8xY4t/VIASAT-HISTORY-FHD.jpg" group-title="MAGYARORSZÁG",VIASAT HISTORY FHD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/129282
+#EXTINF:-1 tvg-id="viasat.history.hu" tvg-name="VIASAT HISTORY HD" tvg-logo="https://i.ibb.co/p62kqXnX/VIASAT-HISTORY-HD.jpg" group-title="MAGYARORSZÁG",VIASAT HISTORY HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/86598
+#EXTINF:-1 tvg-id="viasat.explore.hu" tvg-name="VIASAT EXPLORE FHD" tvg-logo="https://i.ibb.co/60N9smxN/VIASAT-EXPLORE-FHD.jpg" group-title="MAGYARORSZÁG",VIASAT EXPLORE FHD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/44301
+#EXTINF:-1 tvg-id="viasat.explore.hu" tvg-name="VIASAT EXPLORE HD" tvg-logo="https://i.ibb.co/5h4hnZ0D/VIASAT-EXPLORE-HD.jpg" group-title="MAGYARORSZÁG",VIASAT EXPLORE HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/32709
+#EXTINF:-1 tvg-id="travelchannel.hu" tvg-name="TRAVEL CHANNEL FHD" tvg-logo="https://i.ibb.co/rRd8pMZY/TRAVEL-FHD.jpg" group-title="MAGYARORSZÁG",TRAVEL CHANNEL FHD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/127084
+#EXTINF:-1 tvg-id="travelchannel.hu" tvg-name="TRAVEL CHANNEL HD" tvg-logo="https://i.ibb.co/DHRwXhwX/TRAVEL-HD.jpg" group-title="MAGYARORSZÁG",TRAVEL CHANNEL HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/124700
+#EXTINF:-1 tvg-id="hgtv.hu" tvg-name="HGTV HD" tvg-logo="https://i.ibb.co/N2kpMBYC/HGTV.jpg" group-title="MAGYARORSZÁG",HGTV HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/95617
+#EXTINF:-1 tvg-id="hgtv.hu" tvg-name="HGTV SD" tvg-logo="https://i.ibb.co/m5FvdfSp/HGTV-SD.jpg" group-title="MAGYARORSZÁG",HGTV SD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/67361
+#EXTINF:-1 tvg-id="discoverychannel.hu" tvg-name="DISCOVERY CHANNEL FHD" tvg-logo="https://i.ibb.co/LdwbyS53/DISCOVERY-HD.jpg" group-title="MAGYARORSZÁG",DISCOVERY CHANNEL FHD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/19903
+#EXTINF:-1 tvg-id="discoverychannel.hu" tvg-name="DISCOVERY CHANNEL HD" tvg-logo="https://i.ibb.co/yBm5tvz9/DISCOVERY.jpg" group-title="MAGYARORSZÁG",DISCOVERY CHANNEL HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/83280
+#EXTINF:-1 tvg-id="ozonetv.hu" tvg-name="OZONE TV FHD" tvg-logo="https://i.ibb.co/hxhQ3H4B/ozone-fhd.jpg" group-title="MAGYARORSZÁG",OZONE TV FHD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/70061
+#EXTINF:-1 tvg-id="ozonetv.hu" tvg-name="OZONE TV SD" tvg-logo="https://i.ibb.co/5xv4nWBr/ozone.jpg" group-title="MAGYARORSZÁG",OZONE TV SD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/25667
+#EXTINF:-1 tvg-id="fishinghunting.hu" tvg-name="FISHING AND HUNTING FHD" tvg-logo="https://i.ibb.co/Y4XH80qQ/FISHING-HD.jpg" group-title="MAGYARORSZÁG",FISHING AND HUNTING FHD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/27837
+#EXTINF:-1 tvg-id="fishinghunting.hu" tvg-name="FISHING AND HUNTING SD" tvg-logo="https://i.ibb.co/TDYmCHx1/FISHING.jpg" group-title="MAGYARORSZÁG",FISHING AND HUNTING SD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/82353
+#EXTINF:-1 tvg-id="fashion.hu" tvg-name="FASHION BOX HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b8/FashionBox_HD_logo.png" group-title="MAGYARORSZÁG",FASHION BOX HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/133613
+#EXTINF:-1 tvg-id="history.hu" tvg-name="HISTORY FHD" tvg-logo="https://i.ibb.co/wh9QsZCf/HISTORY-FHD.jpg" group-title="MAGYARORSZÁG",HISTORY FHD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/78080
+#EXTINF:-1 tvg-id="history.hu" tvg-name="HISTORY HD" tvg-logo="https://i.ibb.co/QFH4RXkf/HISTORY-HD.jpg" group-title="MAGYARORSZÁG",HISTORY HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/72642
+#EXTINF:-1 tvg-id="" tvg-name="HISTORY 2FHD" tvg-logo="https://i.ibb.co/wh9QsZCf/HISTORY-FHD.jpg" group-title="MAGYARORSZÁG",HISTORY 2FHD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/133548
+#EXTINF:-1 tvg-id="id.xtra.hu" tvg-name="INVESTIGATION DISCOVERY HD" tvg-logo="https://i.ibb.co/sJkdCtRg/INVESTIGATION-HD.jpg" group-title="MAGYARORSZÁG",INVESTIGATION DISCOVERY HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/102595
+#EXTINF:-1 tvg-id="spektrum.home.hu" tvg-name="SPEKTRUM HOME FHD" tvg-logo="https://i.ibb.co/GQXrscWm/spektrum-home-fhd.jpg" group-title="MAGYARORSZÁG",SPEKTRUM HOME FHD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/95938
+#EXTINF:-1 tvg-id="spektrum.home.hu" tvg-name="SPEKTRUM HOME SD" tvg-logo="https://i.ibb.co/W49dkLnx/spektrum-home.jpg" group-title="MAGYARORSZÁG",SPEKTRUM HOME SD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/23177
+#EXTINF:-1 tvg-id="id.xtra.hu" tvg-name="ID XTRA FHD" tvg-logo="https://i.ibb.co/mFvfLzXN/INVESTIGATION-FHD.jpg" group-title="MAGYARORSZÁG",ID XTRA FHD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/66104
+#EXTINF:-1 tvg-id="id.hu" tvg-name="ID XTRA HD" tvg-logo="https://i.ibb.co/sJkdCtRg/INVESTIGATION-HD.jpg" group-title="MAGYARORSZÁG",ID XTRA HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/22074
+#EXTINF:-1 tvg-id="lifetv.hu" tvg-name="LIFE TV HD" tvg-logo="https://i.ibb.co/zVhN6kg1/LIFE-HD.jpg" group-title="MAGYARORSZÁG",LIFE TV HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/74313
+#EXTINF:-1 tvg-id="lifetv.hu" tvg-name="LIFE TV SD" tvg-logo="https://i.ibb.co/SXkmGWCP/LIFE.jpg" group-title="MAGYARORSZÁG",LIFE TV SD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/129987
+#EXTINF:-1 tvg-id="tlc.hu" tvg-name="TLC FHD" tvg-logo="https://i.ibb.co/3mwXxkj5/TLC-FHD.jpg" group-title="MAGYARORSZÁG",TLC FHD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/6106
+#EXTINF:-1 tvg-id="tlc.hu" tvg-name="TLC HD" tvg-logo="https://i.ibb.co/YFBq5jn2/TLC-HD.jpg" group-title="MAGYARORSZÁG",TLC HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/1259
+#EXTINF:-1 tvg-id="food.network.hu" tvg-name="FOOD NETWORK FHD" tvg-logo="https://i.ibb.co/pkPHwT9/FOOD-NETWORK-HD.jpg" group-title="MAGYARORSZÁG",FOOD NETWORK FHD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/52131
+#EXTINF:-1 tvg-id="foodnetwork.hu" tvg-name="FOOD NETWORK HD" tvg-logo="https://i.ibb.co/pkPHwT9/FOOD-NETWORK-HD.jpg" group-title="MAGYARORSZÁG",FOOD NETWORK HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/63067
+#EXTINF:-1 tvg-id="tv.paprika.hu" tvg-name="TV PAPRIKA FHD" tvg-logo="https://i.ibb.co/YTPDtkJS/PAPRIKA-FHD.jpg" group-title="MAGYARORSZÁG",TV PAPRIKA FHD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/60053
+#EXTINF:-1 tvg-id="tvpaprika.hu" tvg-name="TV PAPRIKA HD" tvg-logo="https://i.ibb.co/LBmNPFh/PAPRIKA-HD.jpg" group-title="MAGYARORSZÁG",TV PAPRIKA HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/1080
+#EXTINF:-1 tvg-id="tv2sef.hu" tvg-name="TV2 SEF SD" tvg-logo="https://i.ibb.co/WNsCkyDN/TV2-SEF.jpg" group-title="MAGYARORSZÁG",TV2 SEF SD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/21083
+#EXTINF:-1 tvg-id="erdely.hu" tvg-name="ERDELY TV SD" tvg-logo="https://i.ibb.co/ZzLyvXs/ERDELY-TV.jpg" group-title="MAGYARORSZÁG",ERDELY TV SD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/16407
+#EXTINF:-1 tvg-id="muzsika.hu" tvg-name="MUZSIKA TV SD" tvg-logo="https://i.ibb.co/hxJBC80R/Muzsika-Tv.jpg" group-title="MAGYARORSZÁG",MUZSIKA TV SD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/74370
+#EXTINF:-1 tvg-id="slager.hu" tvg-name="SLAGER TV HD" tvg-logo="https://i.ibb.co/SwLyCpF7/slager-hd.jpg" group-title="MAGYARORSZÁG",SLAGER TV HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/39767
+#EXTINF:-1 tvg-id="slager.hu" tvg-name="SLAGER TV SD" tvg-logo="https://i.ibb.co/LXHZJMqY/slager.jpg" group-title="MAGYARORSZÁG",SLAGER TV SD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/44070
+#EXTINF:-1 tvg-id="dikh.hu" tvg-name="DIKH TV HD" tvg-logo="https://i.ibb.co/5gkhtNcm/ddikh-hd.jpg" group-title="MAGYARORSZÁG",DIKH TV HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/126733
+#EXTINF:-1 tvg-id="dikh.hu" tvg-name="DIKH TV SD" tvg-logo="https://i.ibb.co/LXWKshQx/ddikh.jpg" group-title="MAGYARORSZÁG",DIKH TV SD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/55172
+#EXTINF:-1 tvg-id="Zenebutik.TV.hu" tvg-name="ZENEBUTIK SD" tvg-logo="https://i.ibb.co/NdvJnnSm/zenebutik.jpg" group-title="MAGYARORSZÁG",ZENEBUTIK SD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/108317
+#EXTINF:-1 tvg-id="37" tvg-name="DICSERETEK SD" tvg-logo="https://i.ibb.co/dsvg4c7V/DICSERETEK.jpg" group-title="MAGYARORSZÁG",DICSERETEK SD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/66709
+#EXTINF:-1 tvg-id="" tvg-name="OXYGENMUSIC HD" tvg-logo="https://i.ibb.co/B2MpfVhm/oxygen.jpg" group-title="MAGYARORSZÁG",OXYGENMUSIC HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/104305
+#EXTINF:-1 tvg-id="4music.uk" tvg-name="FIRST MUSIK HD" tvg-logo="https://i.ibb.co/4RgF1tLr/FIRST-MUSIC.jpg" group-title="MAGYARORSZÁG",FIRST MUSIK HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/87788
+#EXTINF:-1 tvg-id="" tvg-name="KRONEHIT TV HD" tvg-logo="https://i.ibb.co/20vmFNCM/kronehit.jpg" group-title="MAGYARORSZÁG",KRONEHIT TV HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/106267
+#EXTINF:-1 tvg-id="TV REBEL" tvg-name="REBEL SD" tvg-logo="https://1000logos.net/wp-content/uploads/2022/10/Rebel-Logo.png" group-title="MAGYARORSZÁG",REBEL SD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/134022
+#EXTINF:-1 tvg-id="Magic TV HD" tvg-name="MAGIC TV SD" tvg-logo="https://i.ibb.co/nqSNnb1y/magic.jpg" group-title="MAGYARORSZÁG",MAGIC TV SD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/113746
+#EXTINF:-1 tvg-id="360TuneBox.hu" tvg-name="360 TUNE BOX HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/360_tune_box.svg/1200px-360_tune_box.svg.png" group-title="MAGYARORSZÁG",360 TUNE BOX HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/134021
+#EXTINF:-1 tvg-id="Stingray iConcerts HD.hu" tvg-name="STINGRAY ICONCERTS HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Stingray_Concerts.svg/1200px-Stingray_Concerts.svg.png" group-title="MAGYARORSZÁG",STINGRAY ICONCERTS HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/134025
+#EXTINF:-1 tvg-id="Mezzo (HD).hu" tvg-name="MEZZO LIVE FHD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/15/Mezzo_Live_HD_logo.png" group-title="MAGYARORSZÁG",MEZZO LIVE FHD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/134024
+#EXTINF:-1 tvg-id="Mezzo.hu" tvg-name="MEZZO HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Logo_Mezzo_%282023%29.svg/512px-Logo_Mezzo_%282023%29.svg.png?20230328143226" group-title="MAGYARORSZÁG",MEZZO HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/134023
+#EXTINF:-1 tvg-id="" tvg-name="DANDE DEEP HAUSE DISTRING HD" tvg-logo="https://i.ibb.co/pxfCt7f/MegaTV.png" group-title="MAGYARORSZÁG",DANDE DEEP HAUSE DISTRING HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/141998
+#EXTINF:-1 tvg-id="" tvg-name="DANCE TECHNO WAREHOUSE HD" tvg-logo="https://i.ibb.co/pxfCt7f/MegaTV.png" group-title="MAGYARORSZÁG",DANCE TECHNO WAREHOUSE HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/141997
+#EXTINF:-1 tvg-id="" tvg-name="DANCE TECH HOUSE TERRANCE HD" tvg-logo="https://i.ibb.co/pxfCt7f/MegaTV.png" group-title="MAGYARORSZÁG",DANCE TECH HOUSE TERRANCE HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/141996
+#EXTINF:-1 tvg-id="" tvg-name="DANCE HOUSE FLOOR HD" tvg-logo="https://i.ibb.co/pxfCt7f/MegaTV.png" group-title="MAGYARORSZÁG",DANCE HOUSE FLOOR HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/141995
+#EXTINF:-1 tvg-id="" tvg-name="DANCE MINIMAL HD" tvg-logo="https://i.ibb.co/pxfCt7f/MegaTV.png" group-title="MAGYARORSZÁG",DANCE MINIMAL HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/141994
+#EXTINF:-1 tvg-id="" tvg-name="DANCE MAINSTAGE HD" tvg-logo="https://i.ibb.co/pxfCt7f/MegaTV.png" group-title="MAGYARORSZÁG",DANCE MAINSTAGE HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/141993
+#EXTINF:-1 tvg-id="" tvg-name="DANCE DOWN TEMPO HD" tvg-logo="https://i.ibb.co/pxfCt7f/MegaTV.png" group-title="MAGYARORSZÁG",DANCE DOWN TEMPO HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/141992
+#EXTINF:-1 tvg-id="" tvg-name="DANCE MELODIC TECH HD" tvg-logo="https://i.ibb.co/pxfCt7f/MegaTV.png" group-title="MAGYARORSZÁG",DANCE MELODIC TECH HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/141991
+#EXTINF:-1 tvg-id="" tvg-name="DANCE TV HD" tvg-logo="https://i.ibb.co/pxfCt7f/MegaTV.png" group-title="MAGYARORSZÁG",DANCE TV HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/141990
+#EXTINF:-1 tvg-id="" tvg-name="NHL FAST CHANNEL HD" tvg-logo="https://image.discovery.indazn.com/eu/v3/linear-channel/none/Logo_LTV_NHL_TV/contain/center/center/none/80/136/112/png/image?brand=dazn" group-title="DAZN  ( ÉLŐ )",NHL FAST CHANNEL HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/168551
+#EXTINF:-1 tvg-id="" tvg-name="RALLY TV HD" tvg-logo="https://image.discovery.indazn.com/eu/v3/linear-channel/none/Logo_Rally_TV/contain/center/center/none/80/136/112/png/image?brand=dazn" group-title="DAZN  ( ÉLŐ )",RALLY TV HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/168550
+#EXTINF:-1 tvg-id="" tvg-name="RED BULL TV HD" tvg-logo="https://image.discovery.indazn.com/eu/v3/linear-channel/none/Logo_LTV_Red-Bull-TV/contain/center/center/none/80/136/112/png/image?brand=dazn" group-title="DAZN  ( ÉLŐ )",RED BULL TV HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/164205
+#EXTINF:-1 tvg-id="" tvg-name="DAZN Unbeaten HD" tvg-logo="https://image.discovery.indazn.com/eu/v3/linear-channel/none/Logo_LTV_Unbeaten/contain/center/center/none/80/136/112/png/image?brand=dazn" group-title="DAZN  ( ÉLŐ )",DAZN Unbeaten HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/164221
+#EXTINF:-1 tvg-id="" tvg-name="NFL NETWORK HD" tvg-logo="https://image.discovery.indazn.com/eu/v3/linear-channel/none/Logo_LTV_NFL-Network/contain/center/center/none/80/136/112/png/image?brand=dazn" group-title="DAZN  ( ÉLŐ )",NFL NETWORK HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/164204
+#EXTINF:-1 tvg-id="" tvg-name="DAZN 1 ( ÉLŐ )" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d6/Dazn-logo.png" group-title="DAZN  ( ÉLŐ )",DAZN 1 ( ÉLŐ )
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/168552
+#EXTINF:-1 tvg-id="" tvg-name="DAZN 2 ( ÉLŐ )" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d6/Dazn-logo.png" group-title="DAZN  ( ÉLŐ )",DAZN 2 ( ÉLŐ )
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/168553
+#EXTINF:-1 tvg-id="" tvg-name="DAZN 3 ( ÉLŐ )" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d6/Dazn-logo.png" group-title="DAZN  ( ÉLŐ )",DAZN 3 ( ÉLŐ )
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/168554
+#EXTINF:-1 tvg-id="" tvg-name="DAZN 4 ( ÉLŐ )" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d6/Dazn-logo.png" group-title="DAZN  ( ÉLŐ )",DAZN 4 ( ÉLŐ )
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/168567
+#EXTINF:-1 tvg-id="" tvg-name="DAZN 5 ( ÉLŐ )" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d6/Dazn-logo.png" group-title="DAZN  ( ÉLŐ )",DAZN 5 ( ÉLŐ )
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/168568
+#EXTINF:-1 tvg-id="ch4" tvg-name="BEN AFFLECK CHANNEL HD" tvg-logo="https://i.ibb.co/7dSjy7T6/Whats-App-Image-2025-09-15-at-01-54-07.jpg" group-title="PRÉMIUM",BEN AFFLECK CHANNEL HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/145126
+#EXTINF:-1 tvg-id="99a7d0df-7c2b-4586-9cfd-11ae786f9b05" tvg-name="MATT DAMON CHANNEL HD" tvg-logo="https://i.ibb.co/0pn3Kt80/Chat-GPT-Image-2026-pr-19-12-56-58.png" group-title="PRÉMIUM",MATT DAMON CHANNEL HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/144840
+#EXTINF:-1 tvg-id="889d500e-365b-4021-9beb-876bb8072cb5" tvg-name="ANTHONY HOPKINS CHANNEL HD" tvg-logo="https://i.ibb.co/SwHD5bCy/Whats-App-Image-2025-09-15-at-20-53-37.jpg" group-title="PRÉMIUM",ANTHONY HOPKINS CHANNEL HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/143765
+#EXTINF:-1 tvg-id="77acf5c5-88f7-4f84-82cc-ddc516e55913" tvg-name="CHARLES BRONSON CHANNEL HD" tvg-logo="https://i.ibb.co/Jj1D3j9r/Chat-GPT-Image-2026-pr-19-12-57-13.png" group-title="PRÉMIUM",CHARLES BRONSON CHANNEL HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/143572
+#EXTINF:-1 tvg-id="a83743a5-1fdb-4413-bcb8-1df7ed1225a2" tvg-name="JET LE CHANNEL HD" tvg-logo="https://i.ibb.co/tpGm983y/Whats-App-Image-2025-09-15-at-20-53-41.jpg" group-title="PRÉMIUM",JET LE CHANNEL HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/142029
+#EXTINF:-1 tvg-id="67aa2de2-93a2-4519-adb3-593fa24abbef" tvg-name="JOHNNY DEPP CHANNEL HD" tvg-logo="https://i.ibb.co/cS7kdJ8k/Chat-GPT-Image-2026-pr-19-12-57-21.png" group-title="PRÉMIUM",JOHNNY DEPP CHANNEL HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/141472
+#EXTINF:-1 tvg-id="1504d8e0-e629-43f3-8ee6-4d31c076b39d" tvg-name="MARK WAHLBERG CHANNEL HD" tvg-logo="https://i.ibb.co/tVMR3X7/7aef4b42-482b-4ff4-9d4e-f5ff583a96e0.png" group-title="PRÉMIUM",MARK WAHLBERG CHANNEL HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/141406
+#EXTINF:-1 tvg-id="c42dfa73-8eed-4c39-9c5f-09eb08148f2f" tvg-name="MORGAN FREEMAN CHANNEL HD" tvg-logo="https://i.ibb.co/7xNWVP03/Chat-GPT-Image-2026-pr-19-12-57-30.png" group-title="PRÉMIUM",MORGAN FREEMAN CHANNEL HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/135555
+#EXTINF:-1 tvg-id="11" tvg-name="ADAM SANDLER CHANNEL HD" tvg-logo="https://i.ibb.co/My9qkHhQ/Adam-Sandler.png" group-title="PRÉMIUM",ADAM SANDLER CHANNEL HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/6251
+#EXTINF:-1 tvg-id="3187e661-1436-4b42-9c93-f55ede72a402" tvg-name="ANGELINA JOLIE CHANNEL HD" tvg-logo="https://i.ibb.co/Mkt9LMZ3/Angelina-Jolie.png" group-title="PRÉMIUM",ANGELINA JOLIE CHANNEL HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/134917
+#EXTINF:-1 tvg-id="fe32b962-3f87-4750-8163-1bb1855eea74" tvg-name="BRAD PIT CHANNEL HD" tvg-logo="https://i.ibb.co/5X7SqTd8/Brad-Pitt.png" group-title="PRÉMIUM",BRAD PIT CHANNEL HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/134810
+#EXTINF:-1 tvg-id="c6a23461-8f3e-4513-bdc7-ead19557fe37" tvg-name="BRUCE WILLIS CHANNEL HD" tvg-logo="https://i.ibb.co/zTRVJ4pJ/Chat-GPT-Image-2026-pr-19-12-56-50.png" group-title="PRÉMIUM",BRUCE WILLIS CHANNEL HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/135134
+#EXTINF:-1 tvg-id="52" tvg-name="BUD SPENCER & TERENCE HILL CHANNEL HD" tvg-logo="https://i.ibb.co/PGV0XtJ0/Chat-GPT-Image-2026-pr-19-12-57-05.png" group-title="PRÉMIUM",BUD SPENCER & TERENCE HILL CHANNEL HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/16490
+#EXTINF:-1 tvg-id="ch4" tvg-name="CHUCK NORRIS CHANNEL HD" tvg-logo="https://i.ibb.co/bRmfgfvS/Chuck-Norris-en-estilo-gr-fico.png" group-title="PRÉMIUM",CHUCK NORRIS CHANNEL HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/159322
+#EXTINF:-1 tvg-id="10" tvg-name="DENZEL WASHINGTON CHANNEL HD" tvg-logo="https://i.ibb.co/HfpyFcZj/Denzel-Washington.png" group-title="PRÉMIUM",DENZEL WASHINGTON CHANNEL HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/18962
+#EXTINF:-1 tvg-id="18e5da82-681b-4b28-ba76-830b2b9859cf" tvg-name="DWAYNE JOHNSON CHANNEL HD" tvg-logo="https://i.ibb.co/QFnyvSZT/Dwayne-Johnson.png" group-title="PRÉMIUM",DWAYNE JOHNSON CHANNEL HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/134376
+#EXTINF:-1 tvg-id="0dc6fd3b-faad-4604-af35-3c6f12a24370" tvg-name="KEANU REEVES CHANNEL HD" tvg-logo="https://i.ibb.co/jPVKqwHx/Keanu-Reeves.png" group-title="PRÉMIUM",KEANU REEVES CHANNEL HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/134635
+#EXTINF:-1 tvg-id="7408f982-b000-4523-a1d8-0677942976f5" tvg-name="EDDIE MURPHY CHANNEL HD" tvg-logo="https://i.ibb.co/Nd6F9VTR/Eddie-Murphy.png" group-title="PRÉMIUM",EDDIE MURPHY CHANNEL HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/134088
+#EXTINF:-1 tvg-id="9" tvg-name="JACKIE CHAN CHANNEL HD" tvg-logo="https://i.ibb.co/9mhGWvPR/Jackie-Chan.png" group-title="PRÉMIUM",JACKIE CHAN CHANNEL HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/47640
+#EXTINF:-1 tvg-id="30e83714-85ef-4c72-8c4a-7ed2043d8b97" tvg-name="JASON STATHAM CHANNEL HD" tvg-logo="https://i.ibb.co/Q3F1Tv0p/Jason-Statham.png" group-title="PRÉMIUM",JASON STATHAM CHANNEL HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/134980
+#EXTINF:-1 tvg-id="53" tvg-name="JEAN CLAUDE VAN DAMME CHANNEL HD" tvg-logo="https://i.ibb.co/rffprbpR/Jean-Claude-Van-Damme.png" group-title="PRÉMIUM",JEAN CLAUDE VAN DAMME CHANNEL HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/14968
+#EXTINF:-1 tvg-id="a9bf78a4-323a-4baf-af29-d1129530e948" tvg-name="LEONARDO DICAPRIO CHANNEL HD" tvg-logo="https://i.ibb.co/My6Ljk6J/Leonardo-Di-Caprio.png" group-title="PRÉMIUM",LEONARDO DICAPRIO CHANNEL HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/134173
+#EXTINF:-1 tvg-id="a7051312-a661-44c7-b108-4aa170ffb2a2" tvg-name="MILLA JOVOVICH CHANNEL HD" tvg-logo="https://i.ibb.co/N2k1Nvf7/Milla-Jovovich.png" group-title="PRÉMIUM",MILLA JOVOVICH CHANNEL HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/135011
+#EXTINF:-1 tvg-id="61208153-8f42-4204-9135-56a572dec935" tvg-name="ROBERT DE NIRO CHANNEL HD" tvg-logo="https://i.ibb.co/yBfMD4QJ/Robert-De-Niro.png" group-title="PRÉMIUM",ROBERT DE NIRO CHANNEL HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/135454
+#EXTINF:-1 tvg-id="e787bfcc-1d5a-4a0a-aaf8-9f14aed9b4bd" tvg-name="RYAN REYNOLDS CHANNEL HD" tvg-logo="https://i.ibb.co/20j06z8z/Ryan-Reynolds.png" group-title="PRÉMIUM",RYAN REYNOLDS CHANNEL HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/134645
+#EXTINF:-1 tvg-id="0ddd02d6-362f-41a0-89d5-a1cbcf141730" tvg-name="TOM HANKS CHANNEL HD" tvg-logo="https://i.ibb.co/FbxDtqkK/Tom-Hanks.png" group-title="PRÉMIUM",TOM HANKS CHANNEL HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/135445
+#EXTINF:-1 tvg-id="f5465429-43d0-45e0-b6c6-48e589390560" tvg-name="TOM CRUISE CHANNEL HD" tvg-logo="https://i.ibb.co/XZSQ1Dv0/Chat-GPT-Image-2026-pr-19-12-56-43.png" group-title="PRÉMIUM",TOM CRUISE CHANNEL HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/134165
+#EXTINF:-1 tvg-id="611cf709-ffca-47c0-b95f-f32a419392b9" tvg-name="VIN DIESEL CHANNEL HD" tvg-logo="https://i.ibb.co/Yrb9D9X/Chat-GPT-Image-2026-pr-19-12-56-36.png" group-title="PRÉMIUM",VIN DIESEL CHANNEL HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/135113
+#EXTINF:-1 tvg-id="a223fc29-597e-442a-8bfd-e585781ca87c" tvg-name="WILL SMITH CHANNEL HD" tvg-logo="https://i.ibb.co/rKQBZ1jk/Chat-GPT-Image-2026-pr-19-12-56-28.png" group-title="PRÉMIUM",WILL SMITH CHANNEL HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/134817
+#EXTINF:-1 tvg-id="" tvg-name="RTL+UEFA 1" tvg-logo="https://i.ibb.co/B5TZkcZg/Screenshot-2025-03-17-232639.jpg" group-title="RTL+ ( ÉLŐ )",RTL+UEFA 1
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/64341
+#EXTINF:-1 tvg-id="" tvg-name="RTL+UEFA 2" tvg-logo="https://i.ibb.co/B5TZkcZg/Screenshot-2025-03-17-232639.jpg" group-title="RTL+ ( ÉLŐ )",RTL+UEFA 2
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/114535
+#EXTINF:-1 tvg-id="" tvg-name="RTL+UEFA 3" tvg-logo="https://i.ibb.co/B5TZkcZg/Screenshot-2025-03-17-232639.jpg" group-title="RTL+ ( ÉLŐ )",RTL+UEFA 3
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/6219
+#EXTINF:-1 tvg-id="" tvg-name="RTL+UEFA 4" tvg-logo="https://i.ibb.co/B5TZkcZg/Screenshot-2025-03-17-232639.jpg" group-title="RTL+ ( ÉLŐ )",RTL+UEFA 4
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/50258
+#EXTINF:-1 tvg-id="" tvg-name="RTL+UEFA 5" tvg-logo="https://i.ibb.co/B5TZkcZg/Screenshot-2025-03-17-232639.jpg" group-title="RTL+ ( ÉLŐ )",RTL+UEFA 5
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/95878
+#EXTINF:-1 tvg-id="" tvg-name="RTL+UEFA 6" tvg-logo="https://i.ibb.co/B5TZkcZg/Screenshot-2025-03-17-232639.jpg" group-title="RTL+ ( ÉLŐ )",RTL+UEFA 6
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/151985
+#EXTINF:-1 tvg-id="" tvg-name="RTL+UEFA 7" tvg-logo="https://i.ibb.co/B5TZkcZg/Screenshot-2025-03-17-232639.jpg" group-title="RTL+ ( ÉLŐ )",RTL+UEFA 7
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/151986
+#EXTINF:-1 tvg-id="24" tvg-name="FILM+3 HD" tvg-logo="https://i.ibb.co/T8pZHcQ/FILM-3.jpg" group-title="PRÉMIUM",FILM+3 HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/63776
+#EXTINF:-1 tvg-id="21" tvg-name="FILM+4 HD" tvg-logo="https://i.ibb.co/7Sk5fk7/FILM-4.jpg" group-title="PRÉMIUM",FILM+4 HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/5913
+#EXTINF:-1 tvg-id="22" tvg-name="FILM+5 HD" tvg-logo="https://i.ibb.co/G2Vtj26/FILM-5.jpg" group-title="PRÉMIUM",FILM+5 HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/59819
+#EXTINF:-1 tvg-id="f6cbf60c-ef63-4d4a-9ff6-e72f91d028c2" tvg-name="FIGHTZONE CHANNEL HD" tvg-logo="https://i.ibb.co/3HtrZfm/Fight-Zone-Channel.png" group-title="PRÉMIUM",FIGHTZONE CHANNEL HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/135400
+#EXTINF:-1 tvg-id="51" tvg-name="STAR MOVIE CHANNEL HD" tvg-logo="https://i.ibb.co/PYBmzRv/STARMOVIESCHANNEL.jpg" group-title="PRÉMIUM",STAR MOVIE CHANNEL HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/124260
+#EXTINF:-1 tvg-id="50" tvg-name="SCI-FI CHANNEL HD" tvg-logo="https://i.ibb.co/L67kLGS/SCI-FI-CHANEL.jpg" group-title="PRÉMIUM",SCI-FI CHANNEL HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/31779
+#EXTINF:-1 tvg-id="17" tvg-name="AXN MOVIES HD" tvg-logo="https://i.ibb.co/N683kj1/AXN-MOVIES.jpg" group-title="PRÉMIUM",AXN MOVIES HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/62392
+#EXTINF:-1 tvg-id="41" tvg-name="METRO GOLDWYN MAYER HD" tvg-logo="https://i.ibb.co/BNcWSZh/Metro-Goldwyn-Mayer.jpg" group-title="PRÉMIUM",METRO GOLDWYN MAYER HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/106902
+#EXTINF:-1 tvg-id="54" tvg-name="WESTERN CHANNEL HD" tvg-logo="https://i.ibb.co/Q8CNcwj/WESTERNCHANNEL.jpg" group-title="PRÉMIUM",WESTERN CHANNEL HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/24298
+#EXTINF:-1 tvg-id="f5be320e-0a6b-4605-8a9b-fe8d3465c057" tvg-name="Netflix akció HD" tvg-logo="https://i.ibb.co/ncfnQK6/netflix.jpg" group-title="NETFLIX",Netflix akció HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/134621
+#EXTINF:-1 tvg-id="63cee57a-9bc3-4a08-a5a4-43a60b78650d" tvg-name="Netflix Családi és gyermekműsorok HD" tvg-logo="https://i.ibb.co/ncfnQK6/netflix.jpg" group-title="NETFLIX",Netflix Családi és gyermekműsorok HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/134622
+#EXTINF:-1 tvg-id="c445f184-c7d3-49af-a42d-59d5b75293ca" tvg-name="Netflix Vígjátékok HD" tvg-logo="https://i.ibb.co/ncfnQK6/netflix.jpg" group-title="NETFLIX",Netflix Vígjátékok HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/134623
+#EXTINF:-1 tvg-id="f96ae21a-58e6-4129-b6cb-702782e7f7af" tvg-name="Netflix Románcok HD" tvg-logo="https://i.ibb.co/ncfnQK6/netflix.jpg" group-title="NETFLIX",Netflix Románcok HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/134624
+#EXTINF:-1 tvg-id="dcbe4859-a66f-41d6-ab8c-afd715930947" tvg-name="Netflix Drámák HD" tvg-logo="https://i.ibb.co/ncfnQK6/netflix.jpg" group-title="NETFLIX",Netflix Drámák HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/134626
+#EXTINF:-1 tvg-id="3dd6b339-0e4b-44a5-a3f7-416705c804fd" tvg-name="Netflix Thriller HD" tvg-logo="https://i.ibb.co/ncfnQK6/netflix.jpg" group-title="NETFLIX",Netflix Thriller HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/134627
+#EXTINF:-1 tvg-id="bfc6dc56-f804-4db6-9ef8-669046d6b1ae" tvg-name="Netflix Sci-fi HD" tvg-logo="https://i.ibb.co/ncfnQK6/netflix.jpg" group-title="NETFLIX",Netflix Sci-fi HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/134628
+#EXTINF:-1 tvg-id="1e084809-6e21-42cc-8c9a-49ca21689149" tvg-name="Netflix Horror HD" tvg-logo="https://i.ibb.co/ncfnQK6/netflix.jpg" group-title="NETFLIX",Netflix Horror HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/134629
+#EXTINF:-1 tvg-id="1a48fc17-788c-4501-841a-18da35d9abfd" tvg-name="Netflix Fantasy HD" tvg-logo="https://i.ibb.co/ncfnQK6/netflix.jpg" group-title="NETFLIX",Netflix Fantasy HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/134630
+#EXTINF:-1 tvg-id="d1bf5d05-86ad-471f-95e9-53752190b507" tvg-name="Netflix Rajzfilm HD" tvg-logo="https://i.ibb.co/ncfnQK6/netflix.jpg" group-title="NETFLIX",Netflix Rajzfilm HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/134631
+#EXTINF:-1 tvg-id="1a77fd26-1df4-4a54-a5d5-8da810de1139" tvg-name="Netflix Zenés Filmek HD" tvg-logo="https://i.ibb.co/ncfnQK6/netflix.jpg" group-title="NETFLIX",Netflix Zenés Filmek HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/134632
+#EXTINF:-1 tvg-id="46" tvg-name="NETFLIX 1 HD" tvg-logo="https://i.ibb.co/ncfnQK6/netflix.jpg" group-title="NETFLIX",NETFLIX 1 HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/22935
+#EXTINF:-1 tvg-id="47" tvg-name="NETFLIX 2 HD" tvg-logo="https://i.ibb.co/ncfnQK6/netflix.jpg" group-title="NETFLIX",NETFLIX 2 HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/543
+#EXTINF:-1 tvg-id="48" tvg-name="NETFLIX 3 HD" tvg-logo="https://i.ibb.co/ncfnQK6/netflix.jpg" group-title="NETFLIX",NETFLIX 3 HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/18653
+#EXTINF:-1 tvg-id="e58006da-9c39-4e8a-8c0c-de1283e20a55" tvg-name="HBO Originals Sorozat HD" tvg-logo="https://i.ibb.co/YhbZ9H1/Max.jpg" group-title="MAX",HBO Originals Sorozat HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/134800
+#EXTINF:-1 tvg-id="ce0d6653-34b8-43e4-a468-1ff5cd71be77" tvg-name="Max Akció Csatorna HD" tvg-logo="https://i.ibb.co/YhbZ9H1/Max.jpg" group-title="MAX",Max Akció Csatorna HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/135399
+#EXTINF:-1 tvg-id="35" tvg-name="HBO ZONE HD" tvg-logo="https://i.ibb.co/9hVvYMx/HBO-ZONE.jpg" group-title="MAX",HBO ZONE HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/94146
+#EXTINF:-1 tvg-id="31" tvg-name="HBO FAMILY HD" tvg-logo="https://i.ibb.co/TWNgyhj/HBO-FAMILY.jpg" group-title="MAX",HBO FAMILY HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/132473
+#EXTINF:-1 tvg-id="33" tvg-name="HBO PLUS HD" tvg-logo="https://i.ibb.co/grP76TN/HBO-PLUS.jpg" group-title="MAX",HBO PLUS HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/21677
+#EXTINF:-1 tvg-id="30" tvg-name="HBO COMEDY HD" tvg-logo="https://i.ibb.co/zND5DLh/HBO-COMEDY.jpg" group-title="MAX",HBO COMEDY HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/16043
+#EXTINF:-1 tvg-id="34" tvg-name="HBO SIGNATURE HD" tvg-logo="https://i.ibb.co/9txKqDL/HBO-SIGNATURAL.jpg" group-title="MAX",HBO SIGNATURE HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/12883
+#EXTINF:-1 tvg-id="32" tvg-name="HBO KIDS HD" tvg-logo="https://i.ibb.co/198W4zY/HBO-KIDS.jpg" group-title="MAX",HBO KIDS HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/93383
+#EXTINF:-1 tvg-id="25" tvg-name="HBO GO HD" tvg-logo="https://i.ibb.co/f02K2C7/HBO-GO.jpg" group-title="MAX",HBO GO HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/28403
+#EXTINF:-1 tvg-id="59" tvg-name="HBO MAX HD" tvg-logo="https://i.ibb.co/6g6LDXY/HBO-MAX.jpg" group-title="MAX",HBO MAX HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/103333
+#EXTINF:-1 tvg-id="60" tvg-name="5 STAR MAX HD" tvg-logo="https://i.ibb.co/JjkNycq/5-STAR-MAX.jpg" group-title="MAX",5 STAR MAX HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/1468
+#EXTINF:-1 tvg-id="62" tvg-name="MORE MAX HD" tvg-logo="https://i.ibb.co/HGq9vq3/MORE-MAX.jpg" group-title="MAX",MORE MAX HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/82020
+#EXTINF:-1 tvg-id="63" tvg-name="MOVIE MAX HD" tvg-logo="https://i.ibb.co/99wCtF4/MOVIES-MAX.jpg" group-title="MAX",MOVIE MAX HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/111994
+#EXTINF:-1 tvg-id="61" tvg-name="ACTION MAX HD" tvg-logo="https://i.ibb.co/WpPp9FV/ACTION-MAX.jpg" group-title="MAX",ACTION MAX HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/16608
+#EXTINF:-1 tvg-id="65" tvg-name="THRILLER MAX HD" tvg-logo="https://i.ibb.co/sWdyVYZ/THRILLER-MAX.jpg" group-title="MAX",THRILLER MAX HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/92786
+#EXTINF:-1 tvg-id="18" tvg-name="DC UNIVERSE HD" tvg-logo="https://i.ibb.co/KmRBKmh/DC.jpg" group-title="MAX",DC UNIVERSE HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/93691
+#EXTINF:-1 tvg-id="e35fe12c-abbc-4402-bf23-f0abc214e2fb" tvg-name="Disney Klasszikusok Csatorna HD" tvg-logo="https://i.ibb.co/YB9wj44z/Disney.png" group-title="DISNEY",Disney Klasszikusok Csatorna HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/135129
+#EXTINF:-1 tvg-id="0c706429-4b65-4f80-ab09-1ab16f167e45" tvg-name="Pixar Premier Csatorna HD" tvg-logo="https://i.ibb.co/YB9wj44z/Disney.png" group-title="DISNEY",Pixar Premier Csatorna HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/135131
+#EXTINF:-1 tvg-id="5c041b4a-a2ea-48a5-ab14-c43e34d64480" tvg-name="Star Wars Galaxis Csatorna HD" tvg-logo="https://i.ibb.co/YB9wj44z/Disney.png" group-title="DISNEY",Star Wars Galaxis Csatorna HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/135132
+#EXTINF:-1 tvg-id="2a5198a8-d0cc-4e2f-bd80-37776d109529" tvg-name="Marvel Akció Csatorna HD" tvg-logo="https://i.ibb.co/YB9wj44z/Disney.png" group-title="DISNEY",Marvel Akció Csatorna HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/135130
+#EXTINF:-1 tvg-id="39" tvg-name="Marvel HD" tvg-logo="https://i.ibb.co/YB9wj44z/Disney.png" group-title="DISNEY",Marvel HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/87211
+#EXTINF:-1 tvg-id="1b3390be-4962-495a-b7c4-8e850870cecb" tvg-name="Zenés és Musical Csatorna HD" tvg-logo="https://i.ibb.co/YB9wj44z/Disney.png" group-title="DISNEY",Zenés és Musical Csatorna HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/135133
+#EXTINF:-1 tvg-id="40" tvg-name="MARVEL & DC HD" tvg-logo="https://i.ibb.co/MPfBFCZ/Marvel-Dc.jpg" group-title="PRÉMIUM",MARVEL & DC HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/95355
+#EXTINF:-1 tvg-id="20" tvg-name="Disney + HD" tvg-logo="https://i.ibb.co/YB9wj44z/Disney.png" group-title="DISNEY",Disney + HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/109746
+#EXTINF:-1 tvg-id="19" tvg-name="Disney Cinema HD" tvg-logo="https://i.ibb.co/YB9wj44z/Disney.png" group-title="DISNEY",Disney Cinema HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/17925
+#EXTINF:-1 tvg-id="38" tvg-name="Magic Cannel HD" tvg-logo="https://i.ibb.co/YB9wj44z/Disney.png" group-title="DISNEY",Magic Cannel HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/28445
+#EXTINF:-1 tvg-id="16" tvg-name="RETRO SCI-FI HD" tvg-logo="https://site-1972129.mozfiles.com/files/1972129/galleries/81125398/large/RETRO.jpg?7784202" group-title="PRÉMIUM",RETRO SCI-FI HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/65772
+#EXTINF:-1 tvg-id="14" tvg-name="RETRO FAMILY HD" tvg-logo="https://site-1972129.mozfiles.com/files/1972129/galleries/81125398/large/RETRO.jpg?7784202" group-title="PRÉMIUM",RETRO FAMILY HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/27367
+#EXTINF:-1 tvg-id="15" tvg-name="RETRO COMEDY HD" tvg-logo="https://site-1972129.mozfiles.com/files/1972129/galleries/81125398/large/RETRO.jpg?7784202" group-title="PRÉMIUM",RETRO COMEDY HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/120851
+#EXTINF:-1 tvg-id="12" tvg-name="RETRO THRILLER HD" tvg-logo="https://site-1972129.mozfiles.com/files/1972129/galleries/81125398/large/RETRO.jpg?7784202" group-title="PRÉMIUM",RETRO THRILLER HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/10917
+#EXTINF:-1 tvg-id="13" tvg-name="RETRO HORROR HD" tvg-logo="https://site-1972129.mozfiles.com/files/1972129/galleries/81125398/large/RETRO.jpg?7784202" group-title="PRÉMIUM",RETRO HORROR HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/637
+#EXTINF:-1 tvg-id="8" tvg-name="COMEDY HD" tvg-logo="http://royal.mystatichost.com/tv_logok/ROYAL.png" group-title="PRÉMIUM",COMEDY HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/50677
+#EXTINF:-1 tvg-id="7" tvg-name="FAMILY HD" tvg-logo="http://royal.mystatichost.com/tv_logok/ROYAL.png" group-title="PRÉMIUM",FAMILY HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/85153
+#EXTINF:-1 tvg-id="4" tvg-name="THRILLER HD" tvg-logo="http://royal.mystatichost.com/tv_logok/ROYAL.png" group-title="PRÉMIUM",THRILLER HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/17921
+#EXTINF:-1 tvg-id="6" tvg-name="HORROR HD" tvg-logo="http://royal.mystatichost.com/tv_logok/ROYAL.png" group-title="PRÉMIUM",HORROR HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/94747
+#EXTINF:-1 tvg-id="42" tvg-name="MOVIES 1 HD" tvg-logo="http://royal.mystatichost.com/tv_logok/MOVIES1.png" group-title="PRÉMIUM",MOVIES 1 HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/128230
+#EXTINF:-1 tvg-id="43" tvg-name="MOVIES 2 HD" tvg-logo="http://royal.mystatichost.com/tv_logok/MOVIES2.png" group-title="PRÉMIUM",MOVIES 2 HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/86952
+#EXTINF:-1 tvg-id="44" tvg-name="MOVIES 3 HD" tvg-logo="http://royal.mystatichost.com/tv_logok/MOVIES3.png" group-title="PRÉMIUM",MOVIES 3 HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/22562
+#EXTINF:-1 tvg-id="45" tvg-name="MOVIES 4 HD" tvg-logo="http://royal.mystatichost.com/tv_logok/MOVIES4.png" group-title="PRÉMIUM",MOVIES 4 HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/122549
+#EXTINF:-1 tvg-id="d0597b81-bdcf-408f-9f57-caf9d6321a06" tvg-name="Minden napra Dáridó" tvg-logo="" group-title="Tv Show",Minden napra Dáridó
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/138474
+#EXTINF:-1 tvg-id="e72c003d-0e45-496a-a576-a77c7e7d2c87" tvg-name="Dancing With The Stars" tvg-logo="" group-title="Tv Show",Dancing With The Stars
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/138475
+#EXTINF:-1 tvg-id="2dd95ddb-69c7-40ef-8da8-1a20ecc7df7a" tvg-name="Netflix Dokumentumfilmek HD" tvg-logo="https://i.ibb.co/ncfnQK6/netflix.jpg" group-title="NETFLIX",Netflix Dokumentumfilmek HD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/134634
+#EXTINF:-1 tvg-id="" tvg-name="NCIS - TENGERÉSZETI HELYSZINELŐK" tvg-logo="https://clipart-library.com/newhp/ncis-logo-vector-free-download-11574218517x1tylwmikv.png" group-title="PRÉMIUM SOROZATOK",NCIS - TENGERÉSZETI HELYSZINELŐK
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/75379
+#EXTINF:-1 tvg-id="0" tvg-name="NCIS: LOS ANGELES" tvg-logo="https://p1.hiclipart.com/preview/327/494/484/forensics-tv-shows-brushs-ncis-los-angeles-logo-png-clipart.jpg" group-title="PRÉMIUM SOROZATOK",NCIS: LOS ANGELES
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/58510
+#EXTINF:-1 tvg-id="" tvg-name="NCIS: NEW ORLEANS" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/NCIS-_New_Orleans_-_Logo.svg/2560px-NCIS-_New_Orleans_-_Logo.svg.png" group-title="PRÉMIUM SOROZATOK",NCIS: NEW ORLEANS
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/122378
+#EXTINF:-1 tvg-id="09b79deb-d29a-479f-954b-9b63df744b46" tvg-name="NCIS: HAWAII" tvg-logo="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/bffc537d-17b1-465d-ab34-d477223ac142/deth9a4-e61ded18-445d-48e1-a6cf-1fa351b2a17a.png/v1/fill/w_800,h_316/ncis_hawaii___logo_vector_by_mundoncislatino_deth9a4-400t.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9NTA2IiwicGF0aCI6IlwvZlwvYmZmYzUzN2QtMTdiMS00NjVkLWFiMzQtZDQ3NzIyM2FjMTQyXC9kZXRoOWE0LWU2MWRlZDE4LTQ0NWQtNDhlMS1hNmNmLTFmYTM1MWIyYTE3YS5wbmciLCJ3aWR0aCI6Ijw9MTI4MCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.p8Z_mi6cnFsp14KKfn499ryTOGY1QZvhoeaLuqPyiUo" group-title="PRÉMIUM SOROZATOK",NCIS: HAWAII
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/4990
+#EXTINF:-1 tvg-id="" tvg-name="CSI: NEW YORK-I HELYSZINELŐK" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Csi_new_york_logo.svg/2560px-Csi_new_york_logo.svg.png" group-title="PRÉMIUM SOROZATOK",CSI: NEW YORK-I HELYSZINELŐK
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/132918
+#EXTINF:-1 tvg-id="" tvg-name="CSI: LAS VEGAS-I HELYSZINELŐK" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f6/Csi-vegas-2021-logo.png" group-title="PRÉMIUM SOROZATOK",CSI: LAS VEGAS-I HELYSZINELŐK
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/132917
+#EXTINF:-1 tvg-id="" tvg-name="CSI: HELYSZÍNELŐK" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/ff/CSI_Logo.png" group-title="PRÉMIUM SOROZATOK",CSI: HELYSZÍNELŐK
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/132916
+#EXTINF:-1 tvg-id="" tvg-name="CSI: MIAMI HELYSZINELŐK" tvg-logo="https://e1.pngegg.com/pngimages/918/402/png-clipart-csi-miami-ico-csi-miami-v5-icon-thumbnail.png" group-title="PRÉMIUM SOROZATOK",CSI: MIAMI HELYSZINELŐK
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/132794
+#EXTINF:-1 tvg-id="" tvg-name="Jóbarátok" tvg-logo="https://i.pinimg.com/736x/48/bf/ab/48bfabbbb3bd240e0c086e38e7a35ea8.jpg" group-title="PRÉMIUM SOROZATOK",Jóbarátok
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/133415
+#EXTINF:-1 tvg-id="b16cf950-f09b-4237-a10e-d8f50c74fbd3" tvg-name="JIM SZERINT A VILÁG" tvg-logo="https://wikiwandv2-19431.kxcdn.com/_next/image?url=https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/AccordingToJim_Logo.jpg/640px-AccordingToJim_Logo.jpg&w=640&q=50" group-title="PRÉMIUM SOROZATOK",JIM SZERINT A VILÁG
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/92004
+#EXTINF:-1 tvg-id="779dd892-eb33-4e5f-98d1-943eb1542130" tvg-name="A DADUS" tvg-logo="https://w7.pngwing.com/pngs/208/328/png-transparent-the-nanny-hd-logo.png" group-title="PRÉMIUM SOROZATOK",A DADUS
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/61895
+#EXTINF:-1 tvg-id="00a19e83-aa31-426c-ad8f-5b0e57b88058" tvg-name="IGY JÁRTAM ANYATOKKAL" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/2c/How_i_met_your_mother_logo.svg" group-title="PRÉMIUM SOROZATOK",IGY JÁRTAM ANYATOKKAL
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/335
+#EXTINF:-1 tvg-id="00d18756-4e33-4c61-8e6b-b6f14a153110" tvg-name="VÉRMES NÉGYES" tvg-logo="https://e7.pngegg.com/pngimages/194/300/png-clipart-hot-in-cleveland-season-6-television-show-dvd-sitcom-cleveland-logo-text-trademark.png" group-title="PRÉMIUM SOROZATOK",VÉRMES NÉGYES
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/423
+#EXTINF:-1 tvg-id="6ef8bd9e-0f21-4773-be76-6c01e244a7c5" tvg-name="AGYMENŐK" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/TBBT_logo.svg/640px-TBBT_logo.svg.png" group-title="PRÉMIUM SOROZATOK",AGYMENŐK
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/57435
+#EXTINF:-1 tvg-id="ea678d2b-ac6c-4d52-b13d-e8805b9aa6ac" tvg-name="KISVÁROS" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxIZySZqiEFJ3Ccspes_FrmI9c9viCIWHf9w&s" group-title="PRÉMIUM SOROZATOK",KISVÁROS
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/121604
+#EXTINF:-1 tvg-id="" tvg-name="Két pasi – meg egy kicsi" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Two-and-a-half-men.svg/1200px-Two-and-a-half-men.svg.png" group-title="PRÉMIUM SOROZATOK",Két pasi – meg egy kicsi
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/73278
+#EXTINF:-1 tvg-id="" tvg-name="Will és Grace" tvg-logo="https://images.justwatch.com/poster/167705718/s332/evad-11" group-title="PRÉMIUM SOROZATOK",Will és Grace
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/72679
+#EXTINF:-1 tvg-id="83b310cb-0c3d-40e6-a56c-89111bc1e306" tvg-name="Dr. House" tvg-logo="https://pics.filmaffinity.com/house_m_d-390502655-large.jpg" group-title="PRÉMIUM SOROZATOK",Dr. House
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/68114
+#EXTINF:-1 tvg-id="" tvg-name="Doktor Murphy" tvg-logo="https://www.mafab.hu/static/2017/137/20/293468_1495130901.2038.jpg" group-title="PRÉMIUM SOROZATOK",Doktor Murphy
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/133434
+#EXTINF:-1 tvg-id="" tvg-name="Hope Klinika" tvg-logo="https://image.pmgstatic.com/cache/resized/w936/files/images/film/posters/166/887/166887152_b13484.jpg" group-title="PRÉMIUM SOROZATOK",Hope Klinika
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/133432
+#EXTINF:-1 tvg-id="2f5a5952-b67e-427b-8aa6-66b674f0ba7e" tvg-name="DOKIK" tvg-logo="https://seeklogo.com/images/S/scrubs-logo-950C2BF4F5-seeklogo.com.png" group-title="PRÉMIUM SOROZATOK",DOKIK
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/24482
+#EXTINF:-1 tvg-id="" tvg-name="Kés/alatt" tvg-logo="https://images.justwatch.com/poster/322030758/s332/evad-5" group-title="PRÉMIUM SOROZATOK",Kés/alatt
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/133433
+#EXTINF:-1 tvg-id="34cf01b7-230d-407f-ad27-4b1c5532f342" tvg-name="A REZIDENS" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c8/The_Resident_Logo_Season_2.png" group-title="PRÉMIUM SOROZATOK",A REZIDENS
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/27226
+#EXTINF:-1 tvg-id="3fb3c6ef-f7f0-43fa-81d7-ab7e80999372" tvg-name="A grace klinika" tvg-logo="https://static.cinemagia.ro/img/db/movie/01/72/87/greys-anatomy-793318l.jpg" group-title="PRÉMIUM SOROZATOK",A grace klinika
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/32910
+#EXTINF:-1 tvg-id="ca21ff37-f5e8-48a5-94b3-09a1e9028b30" tvg-name="Vészhelyzet" tvg-logo="https://image.tmdb.org/t/p/original/mm5G1pTGXMzG79xVrN5VqdLi11v.png" group-title="PRÉMIUM SOROZATOK",Vészhelyzet
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/104889
+#EXTINF:-1 tvg-id="" tvg-name="A polip" tvg-logo="https://www.sorozatbarat.hu/img2/original/zm2bu6yhjkpGisj6rWTGOjbeKE7.jpg" group-title="PRÉMIUM SOROZATOK",A polip
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/133535
+#EXTINF:-1 tvg-id="3b6c48b7-b03c-4aee-937b-29213d8c6da8" tvg-name="GYILKOS ELMÉK" tvg-logo="https://p1.hiclipart.com/preview/262/981/168/forensics-tv-shows-brushs-criminal-minds-text-png-clipart.jpg" group-title="PRÉMIUM SOROZATOK",GYILKOS ELMÉK
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/30698
+#EXTINF:-1 tvg-id="e19c7665-ae88-4755-876b-fd7aed7e840e" tvg-name="BÜNÖS CHICAGO" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/11/Chicago_P.D._%28_NBCUniversal_Media%2C_LLC_television_series%29_logo.svg" group-title="PRÉMIUM SOROZATOK",BÜNÖS CHICAGO
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/117070
+#EXTINF:-1 tvg-id="648e45ad-cb4e-4432-a2d5-43fc4882b9b8" tvg-name="DÖGLÖTT AKTÁK" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/84/Cold_case_logo.svg" group-title="PRÉMIUM SOROZATOK",DÖGLÖTT AKTÁK
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/52135
+#EXTINF:-1 tvg-id="4121740f-014d-4ab4-a903-434b2d43fc25" tvg-name="CASTLE" tvg-logo="https://cdn.freebiesupply.com/logos/large/2x/castle-logo-png-transparent.png" group-title="PRÉMIUM SOROZATOK",CASTLE
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/33667
+#EXTINF:-1 tvg-id="c1e17bcf-4c09-4f38-b830-c1d41b0a3ea0" tvg-name="COLUMBO" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/19/Columbo-Logo.svg" group-title="PRÉMIUM SOROZATOK",COLUMBO
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/100549
+#EXTINF:-1 tvg-id="" tvg-name="Derrick" tvg-logo="https://www.sorozatbarat.hu/img2/original/stAFj5vuhdN7w1voqh9uFaBB1AF.jpg" group-title="PRÉMIUM SOROZATOK",Derrick
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/133534
+#EXTINF:-1 tvg-id="909b78a0-bc70-4ed4-9cc6-505840e4ba63" tvg-name="A SZUPERCSAPAT" tvg-logo="https://seeklogo.com/images/T/the-a-team-logo-9D45CC4AAA-seeklogo.com.png" group-title="PRÉMIUM SOROZATOK",A SZUPERCSAPAT
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/74764
+#EXTINF:-1 tvg-id="0635d825-8bb2-4a38-bfb4-a9f893c657bc" tvg-name="THE BAYWATCH" tvg-logo="https://pngset.com/images/baywatch-baywatch-movie-logo-poster-advertisement-text-flyer-transparent-png-979277.png" group-title="PRÉMIUM SOROZATOK",THE BAYWATCH
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/3211
+#EXTINF:-1 tvg-id="65aa20fb-a0a3-45ca-a62d-55ef48f984f8" tvg-name="RICK ÉS MORTY" tvg-logo="https://1000logos.net/wp-content/uploads/2022/03/Rick-and-Morty.png" group-title="PRÉMIUM SOROZATOK",RICK ÉS MORTY
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/52692
+#EXTINF:-1 tvg-id="6ea12683-99cb-4f31-953b-973bc76bd32e" tvg-name="A SIMPSON CSALÁD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/The_Simpsons_yellow_logo.svg/1200px-The_Simpsons_yellow_logo.svg.png" group-title="PRÉMIUM SOROZATOK",A SIMPSON CSALÁD
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/57249
+#EXTINF:-1 tvg-id="a55dd790-be0c-48ed-8f7e-a373f1084f95" tvg-name="FAMILY GUY" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Family_Guy_Logo.svg/768px-Family_Guy_Logo.svg.png?20240407000258" group-title="PRÉMIUM SOROZATOK",FAMILY GUY
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/85617
+#EXTINF:-1 tvg-id="" tvg-name="Teletabik" tvg-logo="" group-title="RAJZFILMVILÁG",Teletabik
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/137582
+#EXTINF:-1 tvg-id="" tvg-name="Max Akció" tvg-logo="https://i.ibb.co/YhbZ9H1/Max.jpg" group-title="MAX",Max Akció
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/132813
+#EXTINF:-1 tvg-id="" tvg-name="Móri Városi TV" tvg-logo="" group-title="VÁROSI TV",Móri Városi TV
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/14626
+#EXTINF:-1 tvg-id="" tvg-name="Bajai TV" tvg-logo="" group-title="VÁROSI TV",Bajai TV
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/41784
+#EXTINF:-1 tvg-id="" tvg-name="Kanizsa TV" tvg-logo="" group-title="VÁROSI TV",Kanizsa TV
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/15783
+#EXTINF:-1 tvg-id="" tvg-name="City Tv" tvg-logo="" group-title="VÁROSI TV",City Tv
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/53588
+#EXTINF:-1 tvg-id="" tvg-name="Tatai TV" tvg-logo="" group-title="VÁROSI TV",Tatai TV
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/48644
+#EXTINF:-1 tvg-id="" tvg-name="Pannon RTV" tvg-logo="" group-title="VÁROSI TV",Pannon RTV
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/47833
+#EXTINF:-1 tvg-id="" tvg-name="Tisza TV" tvg-logo="" group-title="VÁROSI TV",Tisza TV
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/58492
+#EXTINF:-1 tvg-id="" tvg-name="Zalaegerszegi Televízió" tvg-logo="" group-title="VÁROSI TV",Zalaegerszegi Televízió
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/39504
+#EXTINF:-1 tvg-id="" tvg-name="Debrecen Televízió" tvg-logo="" group-title="VÁROSI TV",Debrecen Televízió
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/38736
+#EXTINF:-1 tvg-id="" tvg-name="Kapos TV" tvg-logo="" group-title="VÁROSI TV",Kapos TV
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/132299
+#EXTINF:-1 tvg-id="" tvg-name="Gyöngyösi TV" tvg-logo="" group-title="VÁROSI TV",Gyöngyösi TV
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/1052
+#EXTINF:-1 tvg-id="" tvg-name="Budapest Európa Televízió" tvg-logo="" group-title="VÁROSI TV",Budapest Európa Televízió
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/45455
+#EXTINF:-1 tvg-id="" tvg-name="RETRO RÁDIÓ" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/tmwsrz6t49l3.png" group-title="RÁDIÓK",RETRO RÁDIÓ
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/8504
+#EXTINF:-1 tvg-id="" tvg-name="RÁDIÓ 1" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/117/radio-1.b688737f.png" group-title="RÁDIÓK",RÁDIÓ 1
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/56577
+#EXTINF:-1 tvg-id="" tvg-name="OXYGEN MUSIC" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/h59HDArAMf.png" group-title="RÁDIÓK",OXYGEN MUSIC
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/50583
+#EXTINF:-1 tvg-id="" tvg-name="PETŐFI RÁDIÓ" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/NYWGrEDcSs.jpg" group-title="RÁDIÓK",PETŐFI RÁDIÓ
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/85201
+#EXTINF:-1 tvg-id="" tvg-name="KOSSUTH RÁDIÓ" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/fYvutDasvv.png" group-title="RÁDIÓK",KOSSUTH RÁDIÓ
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/86620
+#EXTINF:-1 tvg-id="" tvg-name="MULATOS RÁDIÓ" tvg-logo="https://myonlineradio.hu/public/uploads/radio_img/mulatos-radio/list_45.jpg" group-title="RÁDIÓK",MULATOS RÁDIÓ
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/25989
+#EXTINF:-1 tvg-id="" tvg-name="BEST FM" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/wcvvz9lmypup.png" group-title="RÁDIÓK",BEST FM
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/80800
+#EXTINF:-1 tvg-id="" tvg-name="SLÁGER FM" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/t3up2kymwwj7.jpg" group-title="RÁDIÓK",SLÁGER FM
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/88893
+#EXTINF:-1 tvg-id="" tvg-name="DANKÓ RÁDIÓ" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/nKX9cJurwE.png" group-title="RÁDIÓK",DANKÓ RÁDIÓ
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/124816
+#EXTINF:-1 tvg-id="" tvg-name="ROCK FM" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/7WH7nKXkwa.png" group-title="RÁDIÓK",ROCK FM
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/57223
+#EXTINF:-1 tvg-id="" tvg-name="JAZZY RÁDIÓ" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/566/cherie-jazzy.e4a4d879.jpg" group-title="RÁDIÓK",JAZZY RÁDIÓ
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/102118
+#EXTINF:-1 tvg-id="" tvg-name="SUNSHINE RÁDIÓ" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/sF2tvTcL9L.png" group-title="RÁDIÓK",SUNSHINE RÁDIÓ
+http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/34681
