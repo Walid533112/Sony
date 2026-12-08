@@ -312,10 +312,8 @@ https://live.artidijitalmedya.com/artidijital_kanalv/kanalv/playlist.m3u8
 https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&ce=3
 #EXTINF:-1 group-title="turk",kanal 58
 https://live.artidijitalmedya.com/artidijital_kanal58/kanal58/playlist.m3u8
-#EXTINF:-1 group-title="turk",kanal 33
-https://edge1.socialsmart.tv/kanal33/bant1/playlist.m3u8
-#EXTINF:-1 group-title="turk",kanal 32
-https://edge1.socialsmart.tv/kanal32/bant1/playlist.m3u8
+
+
 #EXTINF:-1 group-title="turk",kanal 26
 https://live.artidijitalmedya.com/artidijital_kanal26/kanal26/playlist.m3u8
 #EXTINF:-1 group-title="turk",kanal 23
@@ -326,32 +324,26 @@ https://live.artidijitalmedya.com/artidijital_kanal15/kanal15/playlist.m3u8
 https://live.artidijitalmedya.com/artidijital_kanal12/kanal12/playlist.m3u8
 #EXTINF:-1 group-title="turk",kanal 7 avrupa
 https://livetv.radyotvonline.net/kanal7live/kanal7avr/playlist.m3u8
-#EXTINF:-1 group-title="turk",kanal 3
-https://live.artidijitalmedya.com/artidijital_kanal3/kanal3/playlist.m3u8
+
 #EXTINF:-1 group-title="turk",ilke tv
 https://stream.ilketv.com.tr/hls/ilkecanli.m3u8
 #EXTINF:-1 group-title="turk",haber global
 https://tv.ensonhaber.com/haberglobal/haberglobal.m3u8
 #EXTINF:-1 group-title="turk",haber 61
 https://cdn-haber61tv.yayin.com.tr/haber61tv/smil:haber61tv.smil/index.m3u8
-#EXTINF:-1 group-title="turk",gzt
-https://gzttv-live.lg.mncdn.com/gzttv/gzttv/playlist.m3u8
-#EXTINF:-1 group-title="turk",guneydogu tv
-https://edge1.socialsmart.tv/gtv/bant1/playlist.m3u8
+
+
 #EXTINF:-1 group-title="turk",flash
 https://b01c02nl.mediatriple.net/videoonlylive/mtyycglqauzjhlive/broadcast_67c053c48829f.smil/playlist.m3u8
 #EXTINF:-1 group-title="turk",finans türk
 https://yayin30.haber100.com/live/finansturk/playlist.m3u8
-#EXTINF:-1 group-title="turk",euro D
-https://live.duhnet.tv/S2/HLS_LIVE/eurodnp/playlist.m3u8
-#EXTINF:-1 group-title="turk",Etv manisa
-https://edge1.socialsmart.tv/manisaetv/bant1/playlist.m3u8
+
+
 #EXTINF:-1 group-title="turk",Etv kayseri
 https://live.artidijitalmedya.com/artidijital_etv/etv/playlist.m3u8
 #EXTINF:-1 group-title="turk",es tv
 https://live.artidijitalmedya.com/artidijital_estv/estv/playlist.m3u8
-#EXTINF:-1 group-title="turk",erzurum
-https://win29.yayin.com.tr/erzurumwebtv/erzurumwebtv/iptvdelisi.m3u8
+
 #EXTINF:-1 group-title="turk",ertv
 https://live.artidijitalmedya.com/artidijital_ertv_new/ertv/playlist.m3u8
 #EXTINF:-1 group-title="turk",ekotürk
@@ -366,28 +358,18 @@ https://603c568fccdf5.streamlock.net/live/dhaweb1_C5efC/playlist.m3u8
 https://live.artidijitalmedya.com/artidijital_denizpostasi/denizpostasi/playlist.m3u8
 #EXTINF:-1 group-title="turk",cnbc e
 https://hnpsechtsc.turknet.ercdn.net/xpnvudnlsv/cnbc-e/cnbc-e.m3u8
-#EXTINF:-1 group-title="turk",cay
-https://edge1.socialsmart.tv/caytv/bant1/playlist.m3u8
+
 #EXTINF:-1 group-title="turk",bursa as
 https://live.artidijitalmedya.com/artidijital_astv/astv/playlist.m3u8
-#EXTINF:-1 group-title="turk",bir tv
-https://edge.taksimbilisim.com/birtv/bant1/playlist.m3u8
-#EXTINF:-1 group-title="turk",360
-https://turkmedya-live.ercdn.net/tv360/tv360.m3u8
+
 #EXTINF:-1 group-title="turk",a2tv
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/a2tv/a2tv.m3u8
 #EXTINF:-1 group-title="turk",a haber
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber.m3u8
-#EXTINF:-1 group-title="turk",ada
-https://yayin1.canlitv.fun/live/kibrisadatv.stream/playlist.m3u8
-#EXTINF:-1 group-title="turk",afroturk
-https://edge.socialsmart.tv/naturaltv/bant1/playlist.m3u8
+
 #EXTINF:-1 group-title="turk",aksu tv
 https://live.artidijitalmedya.com/artidijital_aksutv/aksutv/playlist.m3u8
-#EXTINF:-1 group-title="turk",alanya
-https://api-tv3.yayin.com.tr/postatv/postatv/playlist.m3u8
-#EXTINF:-1 group-title="turk",altas tv
-https://edge1.socialsmart.tv/altastv/bant1/playlist.m3u8
+
 #EXTINF:-1 group-title="turk",anadolu net
 https://live.artidijitalmedya.com/artidijital_anadolunet/anadolunet/playlist.m3u8
 #EXTINF:-1 group-title="turk",aras tv
@@ -400,22 +382,19 @@ https://live.presstv.co.uk/hls/ifilm2.m3u8
 https://live.presstv.co.uk/hls/ifilmen.m3u8
 #EXTINF:-1 group-title="turk",تركمان
 http://alpha.tv.online.tm/legacyhls/ch004_720/index.m3u8
-#EXTINF:-1 group-title="turk",تركمان
-https://alpha.tv.online.tm/hls/ch004.m3u8
+
 #EXTINF:-1 group-title="spor",الكويت الرياضيه
 https://kwtsplta.cdn.mangomolo.com/spl/smil:spl.stream.smil/chunklist.m3u8
 #EXTINF:-1 group-title="spor",الكويت الرياضيه
 https://kwtspta.cdn.mangomolo.com/sp/smil:sp.stream.smil/chunklist.m3u8
-#EXTINF:-1 group-title="spor",الكاس2
-https://liveeu-gcps.alkassdigital.net/alkass2-p/20260924T082724Z/mux_video_1080p_ts/hdntl=exp=1790500187~acl=%2F*~data=hdntl~hmac=78e1de2ac29bf50ed5f50641a7684a8f948eee1aa77dbdbd180a95b7cfad25e9/index-1.m3u8
+
 #EXTINF:-1 group-title="spor",البحرين الرياضيه
 https://5c7b683162943.streamlock.net/live/ngrp:bahrainsportstwo_all/playlist.m3u8
 #EXTINF:-1 group-title="spor",رياضيه
 https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8
 #EXTINF:-1 group-title="spor",رياضيه
 https://partneta.cdn.mgmlcdn.com:443/omsport/smil:omsport.stream.smil/chunklist_b4500000.m3u8
-#EXTINF:-1 group-title="syria",برايم
-https://mn-nl.mncdn.com/primetv/live/index.m3u8
+
 
 #EXTINF:-1 tvg-id="" tvg-name="PENTHOUSE REALITY TV  HD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/5/58/PENTHOUSE.png/revision/latest?cb=20220926001159" group-title="XXX",PENTHOUSE REALITY TV  HD
 http://royal-cdn.eu:8080/GaraiErika/pJRGcUF/128619
