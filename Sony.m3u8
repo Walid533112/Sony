@@ -374,4 +374,57 @@ https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8
 #EXTINF:-1 group-title="spor",رياضيه
 https://partneta.cdn.mgmlcdn.com:443/omsport/smil:omsport.stream.smil/chunklist_b4500000.m3u8
 
-
+#EXTINF:-1 tvg-id="" tvg-name="##### EG - EGYPT TV #####" tvg-logo="http://qivo.live/img/6d9e2fe04786a11111e4561954a532f4" group-title="[AR] EGYPT",##### EG - EGYPT TV #####
+http://qivo.live/live/QIVO_59LcDXFSw/L6BwHF4o/620295.ts
+#EXTINF:-1 tvg-id="" tvg-name="##### SY - SYRIA #####" tvg-logo="http://qivo.live/img/f0ed0861abd6247523b030a970e80f4d" group-title="[AR] SYRIA",##### SY - SYRIA #####
+http://qivo.live/live/QIVO_59LcDXFSw/L6BwHF4o/257755.ts
+#EXTINF:-1 tvg-id="" tvg-name="[EG] AL ASKANDARIA 5" tvg-logo="http://qivo.live/img/5ea34f8fda1a18ce9bd292d16c8bbc5a" group-title="[AR] EGYPT",[EG] AL ASKANDARIA 5
+http://qivo.live/live/QIVO_59LcDXFSw/L6BwHF4o/620291.ts
+#EXTINF:-1 tvg-id="" tvg-name="[SY] LANA TV UHD" tvg-logo="http://qivo.live/img/7cd88aaa4fbe392085e35196bf2b9f86" group-title="[AR] SYRIA",[SY] LANA TV UHD
+http://qivo.live/live/QIVO_59LcDXFSw/L6BwHF4o/257761.ts
+#EXTINF:-1 tvg-id="" tvg-name="[EG] AL GHAD TV" tvg-logo="http://qivo.live/img/f5de49eec26bfd73f847b554b7db2a97" group-title="[AR] EGYPT",[EG] AL GHAD TV
+http://qivo.live/live/QIVO_59LcDXFSw/L6BwHF4o/620288.ts
+#EXTINF:-1 tvg-id="" tvg-name="[SY] LANA PLUS" tvg-logo="http://qivo.live/img/df9e6085e18d4b032a59765d8cb82cdd" group-title="[AR] SYRIA",[SY] LANA PLUS
+http://qivo.live/live/QIVO_59LcDXFSw/L6BwHF4o/816433.ts
+#EXTINF:-1 tvg-id="" tvg-name="[EG] AL AHLY" tvg-logo="http://qivo.live/img/cac1b8e9a8ecfbda0be6404f08a51c60" group-title="[AR] EGYPT",[EG] AL AHLY
+http://qivo.live/live/QIVO_59LcDXFSw/L6BwHF4o/620292.ts
+#EXTINF:-1 tvg-id="" tvg-name="[SY] LANA TV 4K +6H" tvg-logo="http://qivo.live/img/7cd88aaa4fbe392085e35196bf2b9f86" group-title="[AR] SYRIA",[SY] LANA TV 4K +6H
+http://qivo.live/live/QIVO_59LcDXFSw/L6BwHF4o/816432.ts
+#EXTINF:-1 tvg-id="" tvg-name="[EG] AL DELTA MASR 6" tvg-logo="http://qivo.live/img/ab383041c2d963f04f35f3c5fd060fd8" group-title="[AR] EGYPT",[EG] AL DELTA MASR 6
+http://qivo.live/live/QIVO_59LcDXFSw/L6BwHF4o/620289.ts
+#EXTINF:-1 tvg-id="" tvg-name="[SY] HALAB TODAY SD" tvg-logo="http://qivo.live/img/bc5e47d75d06939547e3aaa50e4b1c3b" group-title="[AR] SYRIA",[SY] HALAB TODAY SD
+http://qivo.live/live/QIVO_59LcDXFSw/L6BwHF4o/719376.ts
+#EXTINF:-1 tvg-id="" tvg-name="[EG] PANORAMA FM" tvg-logo="http://qivo.live/img/e3aa5d0b8beea173b34475b415cc4cc8" group-title="[AR] EGYPT",[EG] PANORAMA FM
+http://qivo.live/live/QIVO_59LcDXFSw/L6BwHF4o/620294.ts
+#EXTINF:-1 tvg-id="" tvg-name="[SY] LANA HD" tvg-logo="http://qivo.live/img/7cd88aaa4fbe392085e35196bf2b9f86" group-title="[AR] SYRIA",[SY] LANA HD
+http://qivo.live/live/QIVO_59LcDXFSw/L6BwHF4o/816431.ts
+#EXTINF:-1 tvg-id="" tvg-name="EG - HYA TV" tvg-logo="http://qivo.live/img/3c2521e920e3081a69b828d1932bd368" group-title="[AR] EGYPT",EG - HYA TV
+http://qivo.live/live/QIVO_59LcDXFSw/L6BwHF4o/1283449.ts
+#EXTINF:-1 tvg-id="" tvg-name="[SY] ANA SOORIA FHD" tvg-logo="http://qivo.live/img/f4a4bbd8c128a4b3a38a2f6a340914d4" group-title="[AR] SYRIA",[SY] ANA SOORIA FHD
+http://qivo.live/live/QIVO_59LcDXFSw/L6BwHF4o/1285892.ts
+#EXTINF:-1 tvg-id="" tvg-name="EG - AL SHAMS 2 HD" tvg-logo="http://qivo.live/img/4af2e972b7d91e26c556cf0d734eccea" group-title="[AR] EGYPT",EG - AL SHAMS 2 HD
+http://qivo.live/live/QIVO_59LcDXFSw/L6BwHF4o/1284099.ts
+#EXTINF:-1 tvg-id="" tvg-name="[SY] ANA SOORIA HD" tvg-logo="http://qivo.live/img/13a72162d1b33ab982683772ff6764f9" group-title="[AR] SYRIA",[SY] ANA SOORIA HD
+http://qivo.live/live/QIVO_59LcDXFSw/L6BwHF4o/1285891.ts
+#EXTINF:-1 tvg-id="" tvg-name="EG - AL SHAMS  HD" tvg-logo="http://qivo.live/img/cfd948af91a1ee2503be192358ee8e81" group-title="[AR] EGYPT",EG - AL SHAMS  HD
+http://qivo.live/live/QIVO_59LcDXFSw/L6BwHF4o/1283450.ts
+#EXTINF:-1 tvg-id="" tvg-name="[SY] ANA SOORIA SD" tvg-logo="http://qivo.live/img/80b2d782aa29c6b44ba2e78331634898" group-title="[AR] SYRIA",[SY] ANA SOORIA SD
+http://qivo.live/live/QIVO_59LcDXFSw/L6BwHF4o/1285893.ts
+#EXTINF:-1 tvg-id="" tvg-name="[EG] AL HAYAT FHD ?" tvg-logo="http://qivo.live/img/92a09a36670fe294a379372f85f9f3f5" group-title="[AR] EGYPT",[EG] AL HAYAT FHD ?
+http://qivo.live/live/QIVO_59LcDXFSw/L6BwHF4o/620287.ts
+#EXTINF:-1 tvg-id="" tvg-name="[SY] NOOR AL SHAM" tvg-logo="http://qivo.live/img/8d1b65fc26aa2c8c20b4ea3a35582270" group-title="[AR] SYRIA",[SY] NOOR AL SHAM
+http://qivo.live/live/QIVO_59LcDXFSw/L6BwHF4o/257772.ts
+#EXTINF:-1 tvg-id="" tvg-name="[EG] AL HAYAT UHD" tvg-logo="http://qivo.live/img/fb7e7d76a5c7afcde88c4c2feb7a4009" group-title="[AR] EGYPT",[EG] AL HAYAT UHD
+http://qivo.live/live/QIVO_59LcDXFSw/L6BwHF4o/620286.ts
+#EXTINF:-1 tvg-id="" tvg-name="[SY] NOOR AL SHAM" tvg-logo="http://qivo.live/img/8d1b65fc26aa2c8c20b4ea3a35582270" group-title="[AR] SYRIA",[SY] NOOR AL SHAM
+http://qivo.live/live/QIVO_59LcDXFSw/L6BwHF4o/257765.ts
+#EXTINF:-1 tvg-id="" tvg-name="[EG] AL HAYAT MUSALSALAT" tvg-logo="http://qivo.live/img/a486696a598e645fb237f42a04ab7e44" group-title="[AR] EGYPT",[EG] AL HAYAT MUSALSALAT
+http://qivo.live/live/QIVO_59LcDXFSw/L6BwHF4o/620284.ts
+#EXTINF:-1 tvg-id="" tvg-name="[SY] SYRIA DRAMA" tvg-logo="http://qivo.live/img/0f6d17f54ffc7ed4686489de4f2cf2c9" group-title="[AR] SYRIA",[SY] SYRIA DRAMA
+http://qivo.live/live/QIVO_59LcDXFSw/L6BwHF4o/257757.ts
+#EXTINF:-1 tvg-id="" tvg-name="[EG] AL HAYAT DRAMA SD" tvg-logo="http://qivo.live/img/47ac5ac70132bf405aef05c7aaebf82f" group-title="[AR] EGYPT",[EG] AL HAYAT DRAMA SD
+http://qivo.live/live/QIVO_59LcDXFSw/L6BwHF4o/719377.ts
+#EXTINF:-1 tvg-id="" tvg-name="[SY] SYRIAN EDUCATION" tvg-logo="http://qivo.live/img/4b497b94d126ee05bfb74f280a931aa0" group-title="[AR] SYRIA",[SY] SYRIAN EDUCATION
+http://qivo.live/live/QIVO_59LcDXFSw/L6BwHF4o/257758.ts
+#EXTINF:-1 tvg-id="" tvg-name="[EG] AL HIWAR" tvg-logo="http://qivo.live/img/6caf2fbcc882a8faaadefd5ff0a742bf" group-title="[AR] EGYPT",[EG] AL HIWAR
+http://qivo.live/live/QIVO_59LcDXFSw/L6BwHF4o/620283.ts
